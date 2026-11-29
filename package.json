@@ -1,0 +1,19 @@
+{
+  "name": "kaminoshizuku-archives",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SHIZUKU ARCHIVES — 漫画『神の雫』全シリーズ＆ドラマ版 登場ワイン大図鑑（npm依存ゼロ）",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "icons": "node scripts/fetch-icons.mjs",
+    "media": "node scripts/generate-media.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "admin": "node scripts/admin.mjs",
+    "check:site": "node scripts/check-site.mjs"
+  }
+}

@@ -1,0 +1,2655 @@
+[
+  {
+    "id": 1,
+    "status": "published",
+    "name": "シャンボール・ミュジニー プルミエ・クリュ レ・ザムルーズ",
+    "nameOriginal": "Chambolle-Musigny 1er Cru Les Amoureuses",
+    "producer": "ドメーヌ・ジョルジュ・ルーミエ (Domaine Georges Roumier)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCシャンボール・ミュジニー 1級",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約400,000円〜（希少・古酒市場）",
+    "series": [
+      "original",
+      "drops-of-god"
+    ],
+    "volumeInfo": "神の雫 第6巻（第一の使徒）",
+    "volumeNum": 6,
+    "apostleRank": "1",
+    "apostleLabel": "第一の使徒",
+    "motif": "森の奥の泉と恋人たち",
+    "storySummary": "神咲豊多香の遺言が示す最初の使徒。「恋人たち」の名を持つ特級畑ミュジニー隣接の1級畑から生まれ、雫と一青がそれぞれヴィンテージ違い（2001年と1999年）を提示したことで勝敗を分けた記念碑的ワイン。深い森の静寂と蝶が舞う泉の情景を呼び覚ます。",
+    "tastingNotes": "野イチゴやフランボワーズ、スミレの花束に朝露を含んだ森の下草が重なる神秘的なアロマ。絹のように滑らかなタンニンと透明感あふれる長い余韻。",
+    "mariage": "仔鳩のロースト、トリュフを添えた若鶏のフリカッセ",
+    "searchKeyword": "ジョルジュ ルーミエ レ ザムルーズ",
+    "tags": [
+      "十二使徒",
+      "第一の使徒",
+      "ブルゴーニュ1級",
+      "ピノ・ノワール"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 2,
+    "status": "published",
+    "name": "シャトー・パルメ",
+    "nameOriginal": "Château Palmer",
+    "producer": "シャトー・パルメ (Château Palmer)",
+    "vintage": "1999",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCマルゴー（メドック格付け第3級）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン",
+      "メルロー",
+      "プティ・ヴェルド"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約55,000円〜90,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第8巻（第二の使徒）",
+    "volumeNum": 8,
+    "apostleRank": "2",
+    "apostleLabel": "第二の使徒",
+    "motif": "モナ・リザの微笑み（万能の母性）",
+    "storySummary": "メドック格付け3級でありながら1級シャトー・マルゴーに肩を並べると称される名門。メルロー比率の高さが生む優美さと神秘性を、ダ・ヴィンチの名画『モナ・リザ』の慈愛と謎めいた微笑みに重ねて描いた第二の使徒。一青が2000年、雫が1999年を選び抜いた。",
+    "tastingNotes": "黒スグリやプラム、ビロードのような薔薇とカカオの芳香。1999年ならではのたおやかで包み込むような果実味と気品に満ちたテクスチャー。",
+    "mariage": "仔羊のロースト ハーブクラスト添え、鴨胸肉のポワレ",
+    "searchKeyword": "シャトー パルメ マルゴー",
+    "tags": [
+      "十二使徒",
+      "第二の使徒",
+      "メドック格付け3級",
+      "マルゴー"
+    ],
+    "officialUrl": "https://www.chateau-palmer.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 3,
+    "status": "published",
+    "name": "シャトーヌフ・デュ・パプ キュヴェ・ダ・カポ",
+    "nameOriginal": "Châteauneuf-du-Pape Cuvée da Capo",
+    "producer": "ドメーヌ・デュ・ペゴー (Domaine du Pégau)",
+    "vintage": "2000",
+    "type": "red",
+    "regionSlug": "rhone-france",
+    "appellation": "フランス / 南部ローヌ AOCシャトーヌフ・デュ・パプ",
+    "grapes": [
+      "グルナッシュ主体",
+      "シラー",
+      "ムールヴェードルほか計13品種"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約70,000円〜120,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第10〜11巻（第三の使徒）",
+    "volumeNum": 10,
+    "apostleRank": "3",
+    "apostleLabel": "第三の使徒",
+    "motif": "時の流れ・原点への回帰と家族の温もり",
+    "storySummary": "音楽用語で「最初へ戻る」を意味する『ダ・カポ』の名を冠し、偉大なヴィンテージにのみ樹齢100年近い古樹から造られる特別キュヴェ。父と娘が紡ぐ家族の絆と、大地に根ざした原風景を思い出させる第三の使徒。",
+    "tastingNotes": "熟したブラックチェリー、イチジク、プロヴァンスのハーブ（ガリーグ）、黒胡椒とスパイスの圧倒的な凝縮感。力強くも温かい包容力を持つフルボディ。",
+    "mariage": "ジビエ（猪や鹿）の煮込み、牛ほほ肉の赤ワイン煮",
+    "searchKeyword": "ペゴー シャトーヌフ デュ パプ ダ カポ",
+    "tags": [
+      "十二使徒",
+      "第三の使徒",
+      "ローヌ",
+      "古樹"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 4,
+    "status": "published",
+    "name": "シャトー・ラフルール",
+    "nameOriginal": "Château Lafleur",
+    "producer": "シャトー・ラフルール (Château Lafleur)",
+    "vintage": "1994",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー右岸 AOCポムロール",
+    "grapes": [
+      "メルロー 約50%",
+      "カベルネ・フラン 約50%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約150,000円〜300,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第16巻（第四の使徒）",
+    "volumeNum": 16,
+    "apostleRank": "4",
+    "apostleLabel": "第四の使徒",
+    "motif": "甘くほろ苦い「初恋」の記憶",
+    "storySummary": "シャトー・ペトリュスのすぐ向かいに位置しながら、カベルネ・フランを約半分ブレンドすることで唯一無二の気品と涼やかさを放つポムロールの至宝。あえて偉大すぎない1994年ヴィンテージが秘める切なさが「初恋」のテーマと見事に重なった。",
+    "tastingNotes": "黒トリュフ、すみれ、カシスとミントのような清涼感が交錯する複雑なブーケ。引き締まった酸と緻密なタンニンが織りなす知的で凛とした味わい。",
+    "mariage": "牛フィレ肉のグリエ トリュフソース、うずらのロースト",
+    "searchKeyword": "シャトー ラフルール ポムロール",
+    "tags": [
+      "十二使徒",
+      "第四の使徒",
+      "ポムロール",
+      "ボルドー右岸"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 5,
+    "status": "published",
+    "name": "シュヴァリエ・モンラッシェ グラン・クリュ",
+    "nameOriginal": "Chevalier-Montrachet Grand Cru",
+    "producer": "ミシェル・コラン・ドレジェ (Domaine Michel Colin-Deléger)",
+    "vintage": "2000",
+    "type": "white",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCシュヴァリエ・モンラッシェ 特級",
+    "grapes": [
+      "シャルドネ 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約120,000円〜（ドメーヌ継承後はフィリップ・コラン等）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第20巻（第五の使徒）",
+    "volumeNum": 20,
+    "apostleRank": "5",
+    "apostleLabel": "第五の使徒",
+    "motif": "峻険なる名峰マッターホルンと厳父の愛",
+    "storySummary": "モンラッシェの上部斜面に位置し、岩盤のミネラルを極限まで吸い上げる白ワインの最高峰特級畑。アルプス登山編のクライマックスで、容易に人を寄せ付けない孤高の岸壁と、登り切った者だけを包む厳父の眼差しとして描かれた唯一の辛口白の使徒。",
+    "tastingNotes": "白桃や洋梨、白い花々に火打石のような鋭いミネラルとヘーゼルナッツの香ばしさ。鋼のように強靭な酸と圧倒的なスケール感を備える。",
+    "mariage": "オマール海老のロースト、舌平目のムニエル 焦がしバターソース",
+    "searchKeyword": "コラン シュヴァリエ モンラッシェ",
+    "tags": [
+      "十二使徒",
+      "第五の使徒",
+      "ブルゴーニュ特級",
+      "白ワイン最高峰"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 6,
+    "status": "published",
+    "name": "バローロ カンヌビ・ボスキス",
+    "nameOriginal": "Barolo Cannubi Boschis",
+    "producer": "ルチアーノ・サンドローネ (Luciano Sandrone)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "piemonte",
+    "appellation": "イタリア / ピエモンテ DOCGバローロ",
+    "grapes": [
+      "ネッビオーロ 100%"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約35,000円〜60,000円（現行名はアレステ Aleste）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第22〜23巻（第六の使徒）",
+    "volumeNum": 22,
+    "apostleRank": "6",
+    "apostleLabel": "第六の使徒",
+    "motif": "傷ついた魂を包む観音像の慈悲",
+    "storySummary": "バローロ最良の歴史的クリュ「カンヌビ・ボスキス」からモダン・バローロの巨匠サンドローネが生み出した傑作（2013年以降は孫の名を冠した『アレステ』に改称）。厳格なバローロでありながら、疲れ切った心を静かに癒やす仏像の微笑みとして描かれた。",
+    "tastingNotes": "ドライローズ、チェリーリキュール、甘草、白トリュフの芳醇な香り。緻密で丸みを帯びたタンニンが温かく広がる感動的な調和。",
+    "mariage": "白トリュフのタヤリン（手打ちパスタ）、牛肉のブラザート（赤ワイン煮）",
+    "searchKeyword": "ルチアーノ サンドローネ バローロ カンヌビ アレステ",
+    "tags": [
+      "十二使徒",
+      "第六の使徒",
+      "バローロ",
+      "イタリア最高峰"
+    ],
+    "officialUrl": "https://www.sandrone.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 7,
+    "status": "published",
+    "name": "ザ・イノーギュラル イレブン・コンフェッションズ シラー",
+    "nameOriginal": "The Inaugural Eleven Confessions Syrah",
+    "producer": "シネ・クア・ノン (Sine Qua Non)",
+    "vintage": "2003",
+    "type": "red",
+    "regionSlug": "california",
+    "appellation": "アメリカ / カリフォルニア サンタ・リタ・ヒルズ近郊",
+    "grapes": [
+      "シラー主体（少量のヴィオニエ等）"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約250,000円〜（カルトワイン・コレクターズアイテム）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第26〜27巻（第七の使徒）",
+    "volumeNum": 26,
+    "apostleRank": "7",
+    "apostleLabel": "第七の使徒",
+    "motif": "時代を超えて築かれるサグラダ・ファミリア",
+    "storySummary": "毎年異なる名前と芸術的エチケットでリリースされるカリフォルニア究極のカルト・ワイナリーが、自社畑「イレブン・コンフェッションズ」の初収穫記念として世に送り出した伝説の1本。ガウディの未完の大聖堂に重なる圧倒的創造力でニューワールド唯一の使徒となった。",
+    "tastingNotes": "ブラックベリーのコンポート、エスプレッソ、スミレ、燻製肉とエキゾチックなスパイス。驚異的な凝縮度とベルベットのような滑らかさが共存する。",
+    "mariage": "熟成プライムリブの炭火ステーキ、黒胡椒を効かせたラムチョップ",
+    "searchKeyword": "シネ クア ノン シラー",
+    "tags": [
+      "十二使徒",
+      "第七の使徒",
+      "カルトワイン",
+      "カリフォルニア"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 8,
+    "status": "published",
+    "name": "キュヴェ・エクスキーズ セック",
+    "nameOriginal": "Cuvée Exquise Sec",
+    "producer": "ジャック・セロス (Jacques Selosse)",
+    "vintage": "NV",
+    "type": "sparkling",
+    "regionSlug": "champagne",
+    "appellation": "フランス / AOCシャンパーニュ（アヴィーズ グラン・クリュ）",
+    "grapes": [
+      "シャルドネ 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約110,000円〜180,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第30巻（第八の使徒）",
+    "volumeNum": 30,
+    "apostleRank": "8",
+    "apostleLabel": "第八の使徒",
+    "motif": "風にそよぐ大樹と聖母子のやすらぎ",
+    "storySummary": "「シャンパーニュの革命児」アンセルム・セロスが造る、ほんのり甘みを残したセック（やや辛口〜ほのかな甘口）仕立てのブラン・ド・ブラン。通常のブリュットではなくあえて『エクスキーズ』であったことが勝負の鍵となり、母性と樹木の生命力を体現した。",
+    "tastingNotes": "焼きリンゴ、ブリオッシュ、アカシアの蜂蜜、塩キャラメルとチョーク質のミネラル。クリーミーな泡立ちとほのかな甘みが心を解きほぐす。",
+    "mariage": "フォアグラのソテー リンゴのキャラメリゼ添え、白カビチーズ",
+    "searchKeyword": "ジャック セロス エクスキーズ",
+    "tags": [
+      "十二使徒",
+      "第八の使徒",
+      "RMシャンパーニュ",
+      "ブラン・ド・ブラン"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 9,
+    "status": "published",
+    "name": "ブルネッロ・ディ・モンタルチーノ",
+    "nameOriginal": "Brunello di Montalcino",
+    "producer": "ポッジョ・ディ・ソット (Poggio di Sotto)",
+    "vintage": "2005",
+    "type": "red",
+    "regionSlug": "toscana",
+    "appellation": "イタリア / トスカーナ DOCGブルネッロ・ディ・モンタルチーノ",
+    "grapes": [
+      "サンジョヴェーゼ・グロッソ（ブルネッロ）100%"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約35,000円〜55,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第34巻（第九の使徒）",
+    "volumeNum": 34,
+    "apostleRank": "9",
+    "apostleLabel": "第九の使徒",
+    "motif": "勝利への渇望を抱き走り抜くランナー",
+    "storySummary": "故ジュリオ・ガンベッリの指導のもと、大樽熟成による古典的エレガンスの極致を体現するモンタルチーノ南東部の名門。限界を超えてゴールへと突き進むマラソンランナーの汗と栄光、諦めない魂を映し出した第九の使徒。",
+    "tastingNotes": "ザクロやブラッドオレンジ、乾燥ハーブ、紅茶葉と鉄分を帯びたミネラル。引き締まった美しい酸と伸びやかな余韻がどこまでも続く。",
+    "mariage": "ビステッカ・アッラ・フィオレンティーナ（Tボーンステーキ）、猪のラグー",
+    "searchKeyword": "ポッジョ ディ ソット ブルネッロ",
+    "tags": [
+      "十二使徒",
+      "第九の使徒",
+      "ブルネッロ",
+      "サンジョヴェーゼ"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 10,
+    "status": "published",
+    "name": "グラン・エシェゾー グラン・クリュ",
+    "nameOriginal": "Grands Échézeaux Grand Cru",
+    "producer": "ドメーヌ・ロベール・シュルグ (Domaine Robert Sirugue)",
+    "vintage": "2002",
+    "type": "red",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCグラン・エシェゾー 特級",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約90,000円〜160,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第37巻（第十の使徒）",
+    "volumeNum": 37,
+    "apostleRank": "10",
+    "apostleLabel": "第十の使徒",
+    "motif": "雨上がりの空に架かる「希望への虹」",
+    "storySummary": "ヴォーヌ・ロマネ村の実直な家族経営ドメーヌが、わずか0.4ha強の特級畑に植わる樹齢80年超のヴィエイユ・ヴィーニュから生み出す希少なグラン・エシェゾー。掲載後に現実でも入手困難となった1本で、苦難の先に輝く七色の虹として描かれた。",
+    "tastingNotes": "ラズベリーやダークチェリー、牡丹の花、オリエンタルなスパイスと大地のアロマ。ピュアで瑞々しい果実味が幾重にも広がる気高い味わい。",
+    "mariage": "鴨のロースト ベリーソース、エポワスなどのウォッシュチーズ",
+    "searchKeyword": "ロベール シュルグ グラン エシェゾー",
+    "tags": [
+      "十二使徒",
+      "第十の使徒",
+      "ブルゴーニュ特級",
+      "古樹"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 11,
+    "status": "published",
+    "name": "セレクシオ・エスペシャル ヴィニェス・ヴェリェス",
+    "nameOriginal": "Selecció Especial Vinyes Velles",
+    "producer": "フェレール・ボベ (Ferrer Bobet)",
+    "vintage": "2008",
+    "type": "red",
+    "regionSlug": "spain",
+    "appellation": "スペイン / カタルーニャ DOCaプリオラート",
+    "grapes": [
+      "カリニェナ（樹齢100年超古木）主体",
+      "ガルナッチャ・ネグラ"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約18,000円〜28,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第40〜41巻（第十一の使徒）",
+    "volumeNum": 40,
+    "apostleRank": "11",
+    "apostleLabel": "第十一の使徒",
+    "motif": "急斜面を黄金と茜色に染める荘厳な夕陽",
+    "storySummary": "スペイン最高峰の産地プリオラートの険しいリコリェラ（黒粘板岩）土壌に根を張る100年超の古木から造られる情熱のワイン。人生の黄昏時に振り返る誇り高き情熱と、すべてを包み込む雄大な夕陽を表現した第十一の使徒。",
+    "tastingNotes": "ブルーベリーや黒イチジク、黒鉛（グラファイト）の硬質なミネラル、スミレとバルサミコの香り。濃厚でありながら驚くほど冷涼でエレガントな酸。",
+    "mariage": "イベリコ豚ベジョータの炭火焼、仔羊の香草グリル",
+    "searchKeyword": "フェレール ボベ セレクシオ エスペシャル",
+    "tags": [
+      "十二使徒",
+      "第十一の使徒",
+      "プリオラート",
+      "樹齢100年古木"
+    ],
+    "officialUrl": "https://www.ferrerbobet.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 12,
+    "status": "published",
+    "name": "シャトー・ディケム",
+    "nameOriginal": "Château d'Yquem",
+    "producer": "シャトー・ディケム (Château d'Yquem)",
+    "vintage": "1976",
+    "type": "sweet",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCソーテルヌ（特別第1級）",
+    "grapes": [
+      "セミヨン 約80%",
+      "ソーヴィニヨン・ブラン 約20%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約90,000円〜250,000円（1976年古酒は希少）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第42〜43巻（第十二の使徒）",
+    "volumeNum": 43,
+    "apostleRank": "12",
+    "apostleLabel": "第十二の使徒",
+    "motif": "100年の時を超える「魂の継承」",
+    "storySummary": "1本のブドウ樹からグラス1杯しか造られないと言われる世界最高峰の貴腐ワイン。100年以上の寿命を誇る黄金の液体に、神咲豊多香から次世代へと受け継がれるワインへの愛と魂のバトンが託された最後の使徒。",
+    "tastingNotes": "杏のコンフィ、マーマレード、サフラン、蜂蜜、クレーム・ブリュレの絢爛たる香り。濃密な甘美さを凛とした酸が支え、永遠のような余韻を残す。",
+    "mariage": "フォアグラのテリーヌ、ロックフォール（青カビチーズ）、季節のフルーツタルト",
+    "searchKeyword": "シャトー ディケム ソーテルヌ",
+    "tags": [
+      "十二使徒",
+      "第十二の使徒",
+      "貴腐ワイン",
+      "ソーテルヌ特別1級"
+    ],
+    "officialUrl": "https://yquem.fr/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 13,
+    "status": "published",
+    "name": "シャトー・シュヴァル・ブラン",
+    "nameOriginal": "Château Cheval Blanc",
+    "producer": "シャトー・シュヴァル・ブラン (Château Cheval Blanc)",
+    "vintage": "1982",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー右岸 AOCサンテミリオン",
+    "grapes": [
+      "カベルネ・フラン主体",
+      "メルロー"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約250,000円〜450,000円（1982年は伝説的ヴィンテージ）",
+    "series": [
+      "mariage",
+      "original",
+      "drops-of-god"
+    ],
+    "volumeInfo": "マリアージュ 第26巻 最終話（神咲雫の『神の雫』）/ Drops of God S1",
+    "volumeNum": 126,
+    "apostleRank": "kami",
+    "apostleLabel": "神の雫（頂点）",
+    "motif": "完全なるものなど存在しないがゆえの究極の幻影",
+    "storySummary": "全70巻に及ぶ壮大な旅の果てに、主人公・神咲雫が父の遺言の真意を解き明かして選び抜いた『神の雫』。世紀のグレートヴィンテージ1982年のシュヴァル・ブランは、カベルネ・フランとメルローが奇跡の均衡を保ち、さらにドラマ『Drops of God』第1の試練でも重要な鍵を握った。",
+    "tastingNotes": "熟した黒系果実、シダー、トリュフ、なめし革、エキゾチックな東洋のスパイス。圧倒的な気品とシルクの羽衣のような浮遊感を併せ持つ伝説の1本。",
+    "mariage": "牛ヒレ肉のロッシーニ風、トリュフを纏わせた仔牛のロースト",
+    "searchKeyword": "シャトー シュヴァル ブラン",
+    "tags": [
+      "神の雫",
+      "サンテミリオン最高峰",
+      "1982年伝説ヴィンテージ",
+      "最終決戦"
+    ],
+    "officialUrl": "https://www.chateau-cheval-blanc.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 14,
+    "status": "published",
+    "name": "クロ・ド・ラ・ロッシュ グラン・クリュ",
+    "nameOriginal": "Clos de la Roche Grand Cru",
+    "producer": "ドメーヌ・ジャッキー・トルショー (Domaine Jacky Truchot)",
+    "vintage": "2002",
+    "type": "red",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCクロ・ド・ラ・ロッシュ 特級",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約600,000円〜（2005年引退につき現存ボトル極めて希少）",
+    "series": [
+      "mariage",
+      "deuxieme"
+    ],
+    "volumeInfo": "マリアージュ 第26巻（遠峰一青の『神の雫』）/ deuxième 第1巻",
+    "volumeNum": 126,
+    "apostleRank": "kami",
+    "apostleLabel": "神の雫（頂点）",
+    "motif": "無垢なる透明感と生命の尊厳",
+    "storySummary": "遠峰一青が最期の魂を込めて辿り着いた、もうひとつの『神の雫』。2005年に惜しまれつつ引退した伝説の造り手ジャッキー・トルショーのワインは、抽出を抑えた淡い色調の中に宇宙のような奥行きを秘める。続編『deuxième』第1話でも一青の娘・青夜の18歳の誕生日に雫によって抜栓された。",
+    "tastingNotes": "透き通るルビー色から立ち昇る野薔薇、赤スグリ、紅茶、濡れた石灰岩の清らかな香り。重さを一切感じさせない羽のような口当たりと涙を誘う余韻。",
+    "mariage": "うずらや山鳩のシンプルなロースト、素材を活かした滋味深い出汁料理",
+    "searchKeyword": "クロ ド ラ ロッシュ 特級",
+    "tags": [
+      "神の雫",
+      "伝説の引退生産者",
+      "ブルゴーニュ特級",
+      "deuxième起点"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 15,
+    "status": "published",
+    "name": "シャトー・ル・ピュイ エミリアン",
+    "nameOriginal": "Château Le Puy Émilien",
+    "producer": "シャトー・ル・ピュイ (Château Le Puy / Amoreau家)",
+    "vintage": "2003",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCフラン・コート・ド・ボルドー",
+    "grapes": [
+      "メルロー 85%",
+      "カベルネ・ソーヴィニヨン 14%",
+      "カルメネール 1%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約8,500円〜14,000円（上級キュヴェ『バルテルミー』は約4万円〜）",
+    "series": [
+      "drama-2009",
+      "drops-of-god",
+      "original"
+    ],
+    "volumeInfo": "2009年ドラマ版 最終話（ドラマ版『神の雫』）/ Drops of God 登場",
+    "volumeNum": 309,
+    "apostleRank": "kami-drama",
+    "apostleLabel": "ドラマ版・神の雫",
+    "motif": "400年無農薬の大地が育む自然の摂理",
+    "storySummary": "2009年の日本テレビ系ドラマ版最終回において、ドラマオリジナルの『神の雫』として選ばれ、放送直後に世界中から注文が殺到し蔵元が一時出荷停止する社会現象を起こした伝説のビオディナミ・ボルドー。国際共同製作版『Drops of God』でも重要な象徴として登場する。",
+    "tastingNotes": "熟したプラムやイチジク、野生のハーブ、スパイスと清らかな土のニュアンス。酸化防止剤に頼らないピュアで生命力あふれる果汁感が体に染み渡る。",
+    "mariage": "牧草牛のグリル、根菜のロースト、素朴な家庭の煮込み料理",
+    "searchKeyword": "シャトー ル ピュイ エミリアン",
+    "tags": [
+      "ドラマ版神の雫",
+      "ビオディナミ",
+      "自然派ボルドー",
+      "社会現象"
+    ],
+    "officialUrl": "https://www.chateau-le-puy.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 16,
+    "status": "published",
+    "name": "シャトー・モン・ペラ ルージュ",
+    "nameOriginal": "Château Mont-Pérat Rouge",
+    "producer": "デスパーニュ家 (Vignobles Despagne)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / AOCプルミエール・コート・ド・ボルドー（現コート・ド・ボルドー）",
+    "grapes": [
+      "メルロー主体",
+      "カベルネ・ソーヴィニヨン",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約2,400円〜3,500円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第1巻 第1話〜",
+    "volumeNum": 1,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "Queen（フレディ・マーキュリー）のパワフルで華麗な歌声",
+    "storySummary": "神咲雫が人生で初めてワインの衝撃を体験した記念すべき第1巻の主役。数万円のオーパス・ワンと飲み比べても一歩も引かないハスキーでグラマラスな魅力をロックバンド『Queen』の演奏に例え、日本中に空前の「安旨ワインブーム」を巻き起こした。",
+    "tastingNotes": "ブラックチェリーやカシスの濃厚な果実味に、バニラやモカ、トーストしたオーク樽の甘美な香り。パワフルなアタックと親しみやすい果実の厚み。",
+    "mariage": "ハンバーグ デミグラスソース、牛カルビの焼肉、チェダーチーズ",
+    "searchKeyword": "シャトー モン ペラ 赤",
+    "tags": [
+      "安旨ワイン",
+      "第1巻登場",
+      "Queenの表現",
+      "ボルドー"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 17,
+    "status": "published",
+    "name": "ヴォーヌ・ロマネ プルミエ・クリュ クロ・パラントゥ",
+    "nameOriginal": "Vosne-Romanée 1er Cru Cros Parantoux",
+    "producer": "アンリ・ジャイエ / エマニュエル・ルジェ (Henri Jayer / Emmanuel Rouget)",
+    "vintage": "1999",
+    "type": "red",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCヴォーヌ・ロマネ 1級",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約350,000円〜2,000,000円超（アンリ・ジャイエはオークション級）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第1巻",
+    "volumeNum": 1,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "荒れ地を天上の花園へ変えた「ブルゴーニュの神様」の情熱",
+    "storySummary": "第1巻で紫野原みやびが誤って割ってしまったことをきっかけに、雫がデキャンタージュの才能を開花させる物語始動の鍵となった伝説の1本。特級リシュブールの上部の岩だらけの荒れ地を、神様アンリ・ジャイエがダイナマイトで開墾して生み出した奇跡の1級畑。",
+    "tastingNotes": "完熟した木苺、黒スグリ、華やかな薔薇とオリエンタルなスパイス。1級畑の枠を完全に超越した妖艶な凝縮感と天鵞絨（ビロード）の舌触り。",
+    "mariage": "鴨胸肉のロースト、黒トリュフのリゾット",
+    "searchKeyword": "エマニュエル ルジェ クロ パラントゥ",
+    "tags": [
+      "第1巻登場",
+      "アンリ・ジャイエ",
+      "幻のワイン",
+      "ヴォーヌ・ロマネ"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 18,
+    "status": "published",
+    "name": "リシュブール グラン・クリュ",
+    "nameOriginal": "Richebourg Grand Cru",
+    "producer": "ドメーヌ・ド・ラ・ロマネ・コンティ (Domaine de la Romanée-Conti / DRC)",
+    "vintage": "1990",
+    "type": "red",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCリシュブール 特級",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約700,000円〜1,500,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第1巻 第1話",
+    "volumeNum": 1,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "百花が咲き誇る天上の楽園",
+    "storySummary": "第1話冒頭、父・神咲豊多香の圧倒的なワイン世界の象徴として登場し、紫野原みやびが雫のデキャンタージュの腕前によって「百花繚乱の花畑」のヴィジョンを見たDRCの至宝。ブルゴーニュで最も華やかかつ官能的な特級畑のひとつ。",
+    "tastingNotes": "百の花々を束ねたような圧倒的なフローラル香、ダークチェリー、白檀と紅茶のニュアンス。荘厳な骨格とどこまでも広がる官能的な余韻。",
+    "mariage": "ブレス産鶏のロースト クリーム＆モリーユ茸ソース",
+    "searchKeyword": "DRC リシュブール",
+    "tags": [
+      "第1巻登場",
+      "DRC",
+      "ブルゴーニュ特級",
+      "百花繚乱"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 19,
+    "status": "published",
+    "name": "オーパス・ワン",
+    "nameOriginal": "Opus One",
+    "producer": "オーパス・ワン・ワイナリー (Mondavi & Baron Philippe de Rothschild)",
+    "vintage": "2000",
+    "type": "red",
+    "regionSlug": "california",
+    "appellation": "アメリカ / カリフォルニア ナパ・ヴァレー AVAオークヴィル",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "カベルネ・フラン",
+      "プティ・ヴェルド",
+      "マルベック"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約60,000円〜95,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第1巻",
+    "volumeNum": 1,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "二人の巨匠が奏でる華麗なる交響曲（作品番号第1番）",
+    "storySummary": "シャトー・ムートンのフィリップ男爵とカリフォルニアの英雄ロバート・モンダヴィが手を組んだプレミアムワインの代名詞。第1巻でシャトー・モン・ペラとのブラインド比較に用いられ、洗練された気品と王道の完成度を示した。",
+    "tastingNotes": "カシス、ブラックベリー、ダークチョコレート、エスプレッソと杉の気品ある香り。きめ細かなタンニンとサテンのように滑らかなフィニッシュ。",
+    "mariage": "和牛サーロインのグリル、骨付き仔羊のロースト",
+    "searchKeyword": "オーパス ワン ナパ",
+    "tags": [
+      "第1巻登場",
+      "ナパ・ヴァレー",
+      "ボルドーブレンド",
+      "有名銘柄"
+    ],
+    "officialUrl": "https://jp.opusonewinery.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 20,
+    "status": "published",
+    "name": "シャトー・ムートン・ロートシルト",
+    "nameOriginal": "Château Mouton Rothschild",
+    "producer": "バロン・フィリップ・ド・ロートシルト (Baron Philippe de Rothschild)",
+    "vintage": "1982",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCポイヤック（メドック格付け第1級）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約120,000円〜350,000円（1982年は特に高騰）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第2巻",
+    "volumeNum": 2,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "ミレーの名画『晩鐘』が響かせる大地への祈り",
+    "storySummary": "毎年世界的な画家がアートラベルを手掛ける5大シャトーの華。第2巻で神咲家の屋敷を懸けた雫と遠峰一青の初対決（1982年 vs 2000年のブラインド識別）で登場し、夕暮れの畑に響くミレー『晩鐘』の静謐な感動として表現された。",
+    "tastingNotes": "クレーム・ド・カシス、シガーボックス、鉛筆の芯、モカと西洋杉の豪奢なブーケ。堂々たる骨格と芸術的なまでの豊潤さ。",
+    "mariage": "仔羊の鞍下肉のロースト（ポイヤック伝統料理）、熟成牛肉のステーキ",
+    "searchKeyword": "シャトー ムートン ロートシルト",
+    "tags": [
+      "5大シャトー",
+      "メドック格付け1級",
+      "アートラベル",
+      "第2巻対決"
+    ],
+    "officialUrl": "https://www.chateau-mouton-rothschild.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 21,
+    "status": "published",
+    "name": "シャンパーニュ サロン ブラン・ド・ブラン ル・メニル",
+    "nameOriginal": "Champagne Salon Blanc de Blancs Le Mesnil",
+    "producer": "サロン (Champagne Salon)",
+    "vintage": "1995",
+    "type": "sparkling",
+    "regionSlug": "champagne",
+    "appellation": "フランス / AOCシャンパーニュ（ル・メニル・シュル・オジェ グラン・クリュ）",
+    "grapes": [
+      "シャルドネ 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約160,000円〜250,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第2巻",
+    "volumeNum": 2,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "一切の妥協を許さない孤高のクリスタル",
+    "storySummary": "単一村（ル・メニル）、単一品種（シャルドネ）、単一ヴィンテージのみで、10年にわずか数回しか造られない「幻のシャンパーニュ」。重要な接待・会食の席でその場の空気を一変させる至高の食前酒として登場した。",
+    "tastingNotes": "白い花、柑橘のコンフィ、火打石の鮮烈なミネラルと焼きたてのブリオッシュ。針のように繊細な泡立ちと数十年の熟成に耐える驚異的な酸。",
+    "mariage": "キャビア、生牡蠣、白身魚の薄造り（すだち塩）",
+    "searchKeyword": "シャンパーニュ サロン ブラン ド ブラン",
+    "tags": [
+      "幻のシャンパーニュ",
+      "ブラン・ド・ブラン",
+      "第2巻登場"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 22,
+    "status": "published",
+    "name": "シャトー・カロン・セギュール",
+    "nameOriginal": "Château Calon-Ségur",
+    "producer": "シャトー・カロン・セギュール (Château Calon-Ségur)",
+    "vintage": "2000",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCサン・テステフ（メドック格付け第3級）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約22,000円〜32,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第2巻・第7巻",
+    "volumeNum": 7,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "「我が心カロンにあり」——素直になれない恋人たちのハート",
+    "storySummary": "かつてラフィットやラトゥールを所有したセギュール侯爵が「我が心はカロンにあり」と愛したことからハートマークが描かれた名門。作中でも恋愛やバレンタインの象徴として登場し、クラシカルで堅牢なサン・テステフの真髄を見せた。",
+    "tastingNotes": "ビターチョコレート、ミント、カシス、なめし革とスパイスの気品ある香り。サン・テステフらしいしっかりとしたタンニンが熟成で甘美にほどける。",
+    "mariage": "牛タンのシチュー、ローストビーフ、ビターチョコレートを使ったデザート",
+    "searchKeyword": "シャトー カロン セギュール",
+    "tags": [
+      "ハートラベル",
+      "メドック格付け3級",
+      "記念日ワイン",
+      "サン・テステフ"
+    ],
+    "officialUrl": "https://www.calon-segur.fr/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 23,
+    "status": "published",
+    "name": "コート・デュ・ローヌ レ・ドゥー・アルビオン",
+    "nameOriginal": "Côtes du Rhône Les Deux Albion",
+    "producer": "シャトー・ド・サン・コム (Château de Saint Cosme)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "rhone-france",
+    "appellation": "フランス / 南部ローヌ AOCコート・デュ・ローヌ",
+    "grapes": [
+      "シラー",
+      "グルナッシュ",
+      "ムールヴェードル",
+      "クレレット（白品種混醸）"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約3,000円〜4,200円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第3巻",
+    "volumeNum": 3,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "南仏の太陽と野の花が香るビストロの救世主",
+    "storySummary": "1490年から続くジゴンダスの名門サン・コムが、黒ブドウに白ブドウ（クレレット）をわずかに混醸する伝統製法で造るハイコスパ名品。第3巻のビストロ『マ・ファミーユ』編で、厳しい遠峰一青をも納得させる実力を見せた。",
+    "tastingNotes": "スミレやラベンダー、完熟ブラックベリー、黒胡椒と生ハムのような旨味。3,000円台とは思えない深みと滑らかな口当たり。",
+    "mariage": "カスレ（白インゲン豆と鴨・ソーセージの煮込み）、豚肩ロースの香草焼き",
+    "searchKeyword": "サン コム レ ドゥー アルビオン",
+    "tags": [
+      "安旨ワイン",
+      "第3巻登場",
+      "ビストロ料理",
+      "ローヌ"
+    ],
+    "officialUrl": "https://www.saintcosme.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 24,
+    "status": "published",
+    "name": "シャブリ プルミエ・クリュ フルショーム",
+    "nameOriginal": "Chablis 1er Cru Fourchaume",
+    "producer": "メゾン・ルイ・ジャド (Maison Louis Jadot)",
+    "vintage": "2002",
+    "type": "white",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCシャブリ 1級",
+    "grapes": [
+      "シャルドネ 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約6,500円〜9,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第3巻",
+    "volumeNum": 3,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "太古の海の記憶（キンメリジャン土壌）が育む清冽な雫",
+    "storySummary": "牡蠣の化石を豊富に含むキンメリジャン土壌から生まれるシャブリ1級畑の代表格フルショーム。魚介とのマリアージュの基本と奥深さを示す1本として第3巻で描かれ、鋭い酸だけでなく豊かな果実のふくらみを魅せた。",
+    "tastingNotes": "青リンゴやグレープフルーツ、白い花と火打石・潮風を思わせるミネラル感。瑞々しい酸とふくよかなボディが見事に調和する。",
+    "mariage": "生牡蠣、帆立貝のカルパッチョ、白身魚の天ぷら（塩）",
+    "searchKeyword": "ルイ ジャド シャブリ フルショーム",
+    "tags": [
+      "シャブリ1級",
+      "魚介マリアージュ",
+      "第3巻登場",
+      "辛口白"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 25,
+    "status": "published",
+    "name": "シャトー・ボイド・カントナック",
+    "nameOriginal": "Château Boyd-Cantenac",
+    "producer": "シャトー・ボイド・カントナック (Château Boyd-Cantenac)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCマルゴー（メドック格付け第3級）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "カベルネ・フラン",
+      "プティ・ヴェルド"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約8,000円〜12,000円（連載当時はさらに手頃な掘り出し物）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第4巻",
+    "volumeNum": 4,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "着飾った貴族たちが集う一夜の仮面舞踏会（マスカレード）",
+    "storySummary": "フランス対イタリアのワイン対決編で雫が送り出したマルゴー格付け第3級。クレーム・ド・カシスにローストアーモンドや露を含んだ庭園の土の香りが重なり、謎めいた貴族の「仮面舞踏会」の情景を描き出した名シーンの1本。",
+    "tastingNotes": "澄んだ深いルビー色。カシス、香ばしいアーモンド、スモーキーな樽香と森の腐葉土が織りなすエレガントでクラシカルなマルゴー。",
+    "mariage": "牛フィレ肉のポワレ、鴨のコンフィ、ハード系チーズ（コンテ熟成）",
+    "searchKeyword": "シャトー ボイド カントナック",
+    "tags": [
+      "フランスvsイタリア対決",
+      "仮面舞踏会",
+      "メドック格付け3級",
+      "マルゴー"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 26,
+    "status": "published",
+    "name": "ロッジョ・デル・フィラーレ",
+    "nameOriginal": "Roggio del Filare",
+    "producer": "ヴェレノージ (Velenosi)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "italy-others",
+    "appellation": "イタリア / マルケ州 DOCロッソ・ピチェーノ・スペリオーレ",
+    "grapes": [
+      "モンテプルチアーノ 約70%",
+      "サンジョヴェーゼ 約30%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約5,500円〜7,500円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第4巻",
+    "volumeNum": 4,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "並木道を照らす真紅の太陽と情熱の祝祭",
+    "storySummary": "「イタリアの怪人」本間長介がフランス陣営のボイド・カントナックにぶつけたマルケ州の濃厚赤ワイン。圧倒的な太陽の果実味とコストパフォーマンスで雫たちに衝撃を与え、イタリアワインの底力を知らしめた。",
+    "tastingNotes": "完熟したプルーンやブラックチェリー、バニラ、シナモン、チョコレートの濃密なアロマ。ベルベットのように豊満で親しみやすいフルボディ。",
+    "mariage": "ボロネーゼ（ミートソース）のタリアテッレ、スペアリブのグリル",
+    "searchKeyword": "ヴェレノージ ロッジョ デル フィラーレ",
+    "tags": [
+      "フランスvsイタリア対決",
+      "本間長介の刺客",
+      "マルケ州",
+      "濃厚フルボディ"
+    ],
+    "officialUrl": "https://www.velenosivini.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 27,
+    "status": "published",
+    "name": "コントラーダ・ディ・コンチェニゴ",
+    "nameOriginal": "Contrada di Concenigo Colli di Conegliano Rosso",
+    "producer": "ベッレンダ / コスモ家 (Bellenda / Umberto Cosmo)",
+    "vintage": "2002",
+    "type": "red",
+    "regionSlug": "italy-others",
+    "appellation": "イタリア / ヴェネト州 DOCGコッリ・ディ・コネリアーノ・ロッソ",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン",
+      "メルロー",
+      "マルツェミーノ",
+      "インクローチョ・マンツォーニ"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約2,800円〜3,800円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第4巻",
+    "volumeNum": 4,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "カカオとアーモンドが包むヴェネトの隠れた宝石",
+    "storySummary": "プロセッコの名門ベッレンダ（ウンベルト・コスモら兄弟）が手がけるボルドー系＋土着品種ブレンドの赤。手頃な価格ながらカカオとナッツの芳醇な香りで雫を驚愕させ、モン・ペラと並ぶイタリア安旨ワインの代表格となった。",
+    "tastingNotes": "熟した黒系ベリーを優しく包み込むローストナッツ、カカオ、コーヒー豆の香ばしさ。こなれたタンニンと心地よい酸のバランスが秀逸。",
+    "mariage": "生ハムとサラミの盛り合わせ、キノコと牛肉のソテー、ピッツァ・ビスマルク",
+    "searchKeyword": "ベッレンダ コントラーダ ディ コンチェニゴ",
+    "tags": [
+      "安旨ワイン",
+      "フランスvsイタリア対決",
+      "ヴェネト",
+      "高コスパ"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 28,
+    "status": "published",
+    "name": "ブルゴーニュ オート・コート・ド・ニュイ ルージュ",
+    "nameOriginal": "Bourgogne Hautes-Côtes de Nuits Rouge",
+    "producer": "ドメーヌ・グロ・フレール・エ・スール (Domaine Gros Frère et Sœur)",
+    "vintage": "2002",
+    "type": "red",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / AOCブルゴーニュ・オート・コート・ド・ニュイ",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約6,500円〜9,500円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第4〜5巻",
+    "volumeNum": 5,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "高原の涼風に吹かれる可憐な少女の微笑み",
+    "storySummary": "ヴォーヌ・ロマネの名門グロ一族が、コート・ド・ニュイ背後の標高の高い丘陵地で育てる瑞々しいピノ・ノワール。高騰するブルゴーニュの中にあって、華やかな樽香とピュアな赤い果実の魅力を堪能できる入門にして名品。",
+    "tastingNotes": "ラズベリーやチェリーの明るい果実香に、バニラやスミレの甘美なニュアンス。軽快でチャーミングな酸と滑らかな口当たり。",
+    "mariage": "ローストチキン、サーモンのグリル 赤ワインソース、生ハムサラダ",
+    "searchKeyword": "グロ フレール エ スール オート コート ド ニュイ",
+    "tags": [
+      "ブルゴーニュ入門",
+      "グロ一族",
+      "ピノ・ノワール"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 29,
+    "status": "published",
+    "name": "シャトー・シャス・スプリーン",
+    "nameOriginal": "Château Chasse-Spleen",
+    "producer": "シャトー・シャス・スプリーン (Château Chasse-Spleen)",
+    "vintage": "1970",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCムーリス・アン・メドック",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "プティ・ヴェルド"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約6,000円〜9,000円（現行ヴィンテージ）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第7巻",
+    "volumeNum": 7,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "詩人ボードレールが詠んだ「憂鬱（スプリーン）を追い払う」一杯",
+    "storySummary": "メドック格付け外ながら格付けシャトーに匹敵する実力を持つムーリスの盟主。ブランド志向に囚われていた上司の心を解きほぐすため、大衆的な「タレの焼き鳥」と合わせる粋なマリアージュとともに登場した人情味あふれる名作。",
+    "tastingNotes": "カシスやプラム、杉の木、熟成とともに現れるなめし革と甘草の風味。気品ある骨格と心に寄り添う温かみのある味わい。",
+    "mariage": "【作中マリアージュ】タレの焼き鳥（レバー・ねぎま）、鴨のつくね",
+    "searchKeyword": "シャトー シャス スプリーン",
+    "tags": [
+      "焼き鳥マリアージュ",
+      "第7巻登場",
+      "ムーリス",
+      "詩人ゆかり"
+    ],
+    "officialUrl": "https://www.chasse-spleen.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 30,
+    "status": "published",
+    "name": "シャトー・ラグランジュ",
+    "nameOriginal": "Château Lagrange",
+    "producer": "シャトー・ラグランジュ (Château Lagrange / サントリー)",
+    "vintage": "1996",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCサン・ジュリアン（メドック格付け第3級）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "プティ・ヴェルド"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約10,000円〜15,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第8巻",
+    "volumeNum": 8,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "日本人の情熱と誇りが蘇らせた白鳥の湖の城",
+    "storySummary": "1983年にサントリーが経営を引き継ぎ、鈴田健二氏やマルセル・デュカス氏らの献身的な改革によって劇的な復活を遂げたサン・ジュリアン第3級。ボルドーの伝統に敬意を払いながら品質を極めた日仏友好の結晶として描かれる。",
+    "tastingNotes": "黒スグリやブラックベリー、西洋杉、ほのかなミントと上品なオーク香。サン・ジュリアンのお手本のような端正なバランスと気品。",
+    "mariage": "和牛のステーキ わさび醤油添え、ローストビーフ",
+    "searchKeyword": "シャトー ラグランジュ サン ジュリアン",
+    "tags": [
+      "メドック格付け3級",
+      "日本人醸造家の挑戦",
+      "サン・ジュリアン"
+    ],
+    "officialUrl": "https://www.chateau-lagrange.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 31,
+    "status": "published",
+    "name": "シャトー・プピーユ",
+    "nameOriginal": "Château Poupille",
+    "producer": "フィリップ・カリーユ (Philippe Carrille)",
+    "vintage": "1999",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー右岸 AOCカスティヨン・コート・ド・ボルドー",
+    "grapes": [
+      "メルロー 100%"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約3,300円〜4,500円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第9巻",
+    "volumeNum": 9,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "魂を揺さぶるソウルフルなジャズの調べ・亡き先輩からの贈り物",
+    "storySummary": "スイスのブラインド試飲会で最高峰『シャトー・ペトリュス』と最後まで1位を争った実話を持つシンデレラワイン。第9巻で急逝した会社の先輩がロッカーに遺していたボトルとして登場し、読者の涙を誘った屈指の人気銘柄。",
+    "tastingNotes": "完熟プラム、ブラックチェリー、トリュフ、ビターチョコとエスプレッソの芳醇な香り。メルロー100%の肉厚でビロードのような舌触り。",
+    "mariage": "ビーフシチュー、すき焼き、熟成ゴーダチーズ",
+    "searchKeyword": "シャトー プピーユ",
+    "tags": [
+      "安旨ワイン",
+      "シンデレラワイン",
+      "第9巻感動作",
+      "メルロー100%"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 32,
+    "status": "published",
+    "name": "ザ・ラフィング・マグパイ シラーズ・ヴィオニエ",
+    "nameOriginal": "The Laughing Magpie Shiraz Viognier",
+    "producer": "ダーレンベルグ (d'Arenberg)",
+    "vintage": "2003",
+    "type": "red",
+    "regionSlug": "oceania-world",
+    "appellation": "オーストラリア / 南オーストラリア州 マクラーレン・ヴェイル",
+    "grapes": [
+      "シラーズ 約92%",
+      "ヴィオニエ 約8%"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約3,200円〜4,200円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第9巻",
+    "volumeNum": 9,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "ユーカリの森に響くカササギ（マグパイ）の陽気な歌声",
+    "storySummary": "赤い斜めストライプ（タスキ）のラベルでおなじみの南豪州の名門ダーレンベルグが、北部ローヌのコート・ロティに範を取ってシラーズに白ブドウのヴィオニエを混醸した快作。新世界の自由な発想と親しみやすさを鮮やかに印象づけた。",
+    "tastingNotes": "ブルーベリーやプラムの濃厚な果実に、ヴィオニエ由来の杏やスミレの華やかな香り、ユーカリと黒胡椒のアクセント。",
+    "mariage": "BBQスペアリブ、ラム肉のジンギスカン、スパイシーなソーセージ",
+    "searchKeyword": "ダーレンベルグ ラフィング マグパイ",
+    "tags": [
+      "安旨ワイン",
+      "オーストラリア",
+      "シラーズ・ヴィオニエ",
+      "赤タスキ"
+    ],
+    "officialUrl": "https://www.darenberg.com.au/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 33,
+    "status": "published",
+    "name": "アルマヴィーヴァ",
+    "nameOriginal": "Almaviva",
+    "producer": "コンチャ・イ・トロ ＆ バロン・フィリップ・ド・ロートシルト",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "chile-argentina",
+    "appellation": "チリ / マイポ・ヴァレー DOプエンテ・アルト",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "カルメネール",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約24,000円〜33,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第12巻",
+    "volumeNum": 12,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "アンデスの大地とボルドー貴族が結んだ情熱の血統",
+    "storySummary": "チリ最大の名門コンチャ・イ・トロとシャトー・ムートンのロートシルト家がタッグを組んだチリの最高峰プレミアムワイン。モーツァルト『フィガロの結婚』のアルマヴィーヴァ伯爵に由来し、チリ固有種カルメネールのスパイシーな個性が光る。",
+    "tastingNotes": "ブラックカラント、熟したプラム、杉、タバコの葉、ダークチョコレートの重厚な香り。緻密で力強いタンニンと長い余韻。",
+    "mariage": "牛リブロースの炭火グリル、エンパナーダ（肉包み焼き）",
+    "searchKeyword": "アルマヴィーヴァ チリ ワイン",
+    "tags": [
+      "チリ最高峰",
+      "ムートン合弁",
+      "第12巻登場",
+      "プレミアムワイン"
+    ],
+    "officialUrl": "https://www.almavivawinery.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 34,
+    "status": "published",
+    "name": "モンテス・アルファ・エム",
+    "nameOriginal": "Montes Alpha M",
+    "producer": "モンテス (Viña Montes)",
+    "vintage": "2003",
+    "type": "red",
+    "regionSlug": "chile-argentina",
+    "appellation": "チリ / コルチャグア・ヴァレー アパルタ",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン 80%",
+      "カベルネ・フラン 10%",
+      "メルロー 5%",
+      "プティ・ヴェルド 5%"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約14,000円〜20,000円（通常のモンテス・アルファは約2,500円）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第13巻",
+    "volumeNum": 13,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "守護天使が翼を広げるチリ・プレミアムの金字塔",
+    "storySummary": "「チリでも世界最高水準のワインを造れる」と証明したパイオニア、モンテス社の頂点に君臨するボルドーブレンド。ラベルに描かれた天使のモチーフとともに、太陽の恵みと洗練されたエレガンスの融合を体現する。",
+    "tastingNotes": "完熟カシス、ブラックベリー、バニラ、シガーと黒胡椒の複雑なレイヤー。ベルベットのように滑らかなタンニンと堂々たる品格。",
+    "mariage": "牛サーロインステーキ、鴨のロースト バルサミコソース",
+    "searchKeyword": "モンテス アルファ エム",
+    "tags": [
+      "チリプレミアム",
+      "天使のラベル",
+      "ボルドーブレンド"
+    ],
+    "officialUrl": "https://www.monteswines.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 35,
+    "status": "published",
+    "name": "カレラ ジェンセン ピノ・ノワール",
+    "nameOriginal": "Calera Jensen Vineyard Pinot Noir",
+    "producer": "カレラ・ワイン・カンパニー (Calera Wine Company / Josh Jensen)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "california",
+    "appellation": "アメリカ / カリフォルニア AVAマウント・ハーラン",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約18,000円〜28,000円（セントラル・コースト版は約4,000円）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第15巻",
+    "volumeNum": 15,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "「カリフォルニアのロマネ・コンティ」——石灰岩の夢を追った開拓者",
+    "storySummary": "若き日にDRCやデュジャックで修行したジョシュ・ジェンセンが、ブルゴーニュと同じ石灰質土壌を求めて標高670mのマウント・ハーランを2年がかりで探し当てて植樹した伝説の単一畑ピノ・ノワール。",
+    "tastingNotes": "ダークチェリー、野イチゴ、バラの花びら、タイムやクローブの妖艶なスパイス香。カリフォルニアの太陽と石灰岩のミネラルが結晶した逸品。",
+    "mariage": "ローストダック、サーモンのグリル ピノ・ノワールソース、キノコのソテー",
+    "searchKeyword": "カレラ ジェンセン ピノ ノワール",
+    "tags": [
+      "カリフォルニアのロマネ・コンティ",
+      "ピノ・ノワール",
+      "単一畑"
+    ],
+    "officialUrl": "https://www.calerawine.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 36,
+    "status": "published",
+    "name": "アマローネ・デッラ・ヴァルポリチェッラ・クラシコ",
+    "nameOriginal": "Amarone della Valpolicella Classico",
+    "producer": "ベルターニ (Bertani)",
+    "vintage": "1997",
+    "type": "red",
+    "regionSlug": "italy-others",
+    "appellation": "イタリア / ヴェネト州 DOCGアマローネ・デッラ・ヴァルポリチェッラ",
+    "grapes": [
+      "コルヴィーナ・ヴェロネーゼ",
+      "ロンディネッラ"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約18,000円〜26,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第18巻",
+    "volumeNum": 18,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "静寂の夜に浸る「瞑想のワイン（ヴィーノ・ダ・メディタツィオーネ）」",
+    "storySummary": "収穫したブドウを竹簀の上で数ヶ月間陰干し（アパッシメント）し、糖分と旨味を凝縮させてから辛口に醸造するヴェネトの伝統芸術。1958年から伝統製法を守り抜くベルターニのアマローネは、時が止まったかのような深い余韻をもたらす。",
+    "tastingNotes": "ドライチェリー、プルーン、カカオ、紅茶、甘草とバルサミコの濃密なブーケ。高いアルコール感を感じさせない優雅な酸とほろ苦い余韻。",
+    "mariage": "長期熟成パルミジャーノ・レッジャーノ、ゴルゴンゾーラ、牛肉の赤ワイン煮込み",
+    "searchKeyword": "ベルターニ アマローネ クラシコ",
+    "tags": [
+      "アマローネ",
+      "陰干しブドウ",
+      "瞑想のワイン",
+      "ヴェネト"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 37,
+    "status": "published",
+    "name": "サッシカイア",
+    "nameOriginal": "Sassicaia",
+    "producer": "テヌータ・サン・グイド (Tenuta San Guido)",
+    "vintage": "2001",
+    "type": "red",
+    "regionSlug": "toscana",
+    "appellation": "イタリア / トスカーナ州 DOCボルゲリ・サッシカイア",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン 85%",
+      "カベルネ・フラン 15%"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約42,000円〜65,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第21巻",
+    "volumeNum": 21,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "イタリアワインに革命を起こした孤高の貴公子",
+    "storySummary": "「石の多い土地」を意味するボルゲリの地で、伝統規定に縛られずカベルネ種を植えて「スーパータスカン」の歴史を切り拓いた元祖にして頂点。イタリアで唯一、単独ワイナリーとして独自のDOC（ボルゲリ・サッシカイア）を認められた至宝。",
+    "tastingNotes": "ブラックカラント、地中海のローズマリーや月桂樹、杉の木とミネラル感。ボルドー1級にも通じる端正な骨格とシルキーな気品。",
+    "mariage": "猪のロースト ローズマリー風味、Tボーンステーキ、熟成ペコリーノチーズ",
+    "searchKeyword": "サッシカイア ボルゲリ",
+    "tags": [
+      "スーパータスカン",
+      "ボルゲリ",
+      "単独DOC",
+      "イタリア銘醸"
+    ],
+    "officialUrl": "https://www.tenutasanguido.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 38,
+    "status": "published",
+    "name": "バローロ リゼルヴァ モンフォルティーノ",
+    "nameOriginal": "Barolo Riserva Monfortino",
+    "producer": "ジャコモ・コンテルノ (Giacomo Conterno)",
+    "vintage": "1999",
+    "type": "red",
+    "regionSlug": "piemonte",
+    "appellation": "イタリア / ピエモンテ DOCGバローロ・リゼルヴァ",
+    "grapes": [
+      "ネッビオーロ 100%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約180,000円〜300,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第22巻（第六の使徒編）",
+    "volumeNum": 22,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "玉座に君臨する伝統派バローロの絶対帝王",
+    "storySummary": "特に優れた年にのみ造られ、大樽で7年もの歳月をかけて熟成される古典派バローロの最高峰。第六の使徒探しの過程でバローロの奥深さと威厳を象徴する存在として登場し、その圧倒的なスケールで圧倒した。",
+    "tastingNotes": "ドライローズ、タール、トリュフ、乾燥イチジク、スパイスと鉄のニュアンス。鋼のようなタンニンと何十年も輝き続ける不滅の生命力。",
+    "mariage": "野兎や鹿の赤ワイン煮込み、白トリュフを削ったリゾット",
+    "searchKeyword": "ジャコモ コンテルノ バローロ",
+    "tags": [
+      "伝統派バローロ最高峰",
+      "長期大樽熟成",
+      "ピエモンテ"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 39,
+    "status": "published",
+    "name": "サンセール レ・モン・ダネ",
+    "nameOriginal": "Sancerre Les Monts Damnés",
+    "producer": "パスカル・コタ (Pascal Cotat)",
+    "vintage": "2005",
+    "type": "white",
+    "regionSlug": "rhone-france",
+    "appellation": "フランス / ロワール渓谷 AOCサンセール",
+    "grapes": [
+      "ソーヴィニヨン・ブラン 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約9,000円〜15,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第24巻",
+    "volumeNum": 24,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "「呪われた山」の急斜面が生む閃光のミネラル",
+    "storySummary": "シャヴィニョール村の耕作困難なほどの急斜面「レ・モン・ダネ（呪われた山）」から手摘み・自然酵母で造られるロワール白の最高峰のひとつ。ソーヴィニヨン・ブランの概念を覆すほどの厚みと熟成ポテンシャルを誇る。",
+    "tastingNotes": "完熟グレープフルーツ、白桃、カシスの芽、濡れた石灰岩の鮮烈なミネラル。凛とした酸と蜜のような余韻が長く響く。",
+    "mariage": "クロタン・ド・シャヴィニョール（山羊乳チーズ）、川魚のムニエル",
+    "searchKeyword": "サンセール モン ダネ",
+    "tags": [
+      "ロワール名品",
+      "ソーヴィニヨン・ブラン",
+      "シェーヴルチーズ"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 40,
+    "status": "published",
+    "name": "紫鈴 rindo（リンドウ）",
+    "nameOriginal": "Kenzo Estate rindo",
+    "producer": "ケンゾー・エステイト (Kenzo Estate / 辻本憲三)",
+    "vintage": "2007",
+    "type": "red",
+    "regionSlug": "california",
+    "appellation": "アメリカ / カリフォルニア AVAナパ・ヴァレー",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "プティ・ヴェルド",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約15,000円〜22,000円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第28巻",
+    "volumeNum": 28,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "ナパの手つかずの山上に日本人オーナーが拓いた紫の理想郷",
+    "storySummary": "カプコン創業者・辻本憲三氏がナパ・ヴァレーの広大な山林を開墾し、天才栽培家デイヴィッド・アブリューと醸造家ハイディ・バレットを迎えて生み出したフラッグシップ。繊細さと力強さを兼ね備え、和食にも寄り添うナパ・ボルドーブレンド。",
+    "tastingNotes": "ブラックチェリーやブルーベリー、スミレ、黒胡椒と上質なココアのアロマ。きめ細かく緻密なタンニンと清涼感のある余韻。",
+    "mariage": "黒毛和牛の網焼き、すき焼き、鰻の蒲焼（山椒添え）",
+    "searchKeyword": "ケンゾー エステイト 紫鈴 rindo",
+    "tags": [
+      "ナパ・ヴァレー",
+      "日本人オーナー",
+      "和食に合う赤"
+    ],
+    "officialUrl": "https://www.kenzoestate.jp/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 41,
+    "status": "published",
+    "name": "ファン・ヒル シルバー・ラベル（クアトロ・メセス / ドセ・メセス）",
+    "nameOriginal": "Juan Gil Etiqueta Plata (12 Meses)",
+    "producer": "ボデガス・ファン・ヒル (Bodegas Juan Gil)",
+    "vintage": "2010",
+    "type": "red",
+    "regionSlug": "spain",
+    "appellation": "スペイン / ムルシア州 DOフミーリャ",
+    "grapes": [
+      "モナストレル 100%"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約2,200円〜3,600円（クアトロ・メセスは約1,800円〜）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第35巻",
+    "volumeNum": 35,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "灼熱の太陽と石灰岩が育んだスペインの濃厚果実爆弾",
+    "storySummary": "標高700mの過酷な乾燥地帯フミーリャに育つ樹齢40年超の古木モナストレルから造られ、1万円クラスのワインに匹敵すると作中でも絶賛された超ハイコスパ・スペインワイン。日本限定の桜ラベル（クアトロ・メセス）も絶大な人気を誇る。",
+    "tastingNotes": "完熟ブラックベリーやプラムのジャム、バニラ、モカ、シナモンの甘美で濃厚な香り。圧倒的な果実の凝縮感とベルベットのような口当たり。",
+    "mariage": "豚スペアリブのBBQ、チョリソーのアヒージョ、ハンバーグ",
+    "searchKeyword": "ファン ヒル シルバー ラベル フミーリャ",
+    "tags": [
+      "安旨ワイン",
+      "スペイン",
+      "モナストレル",
+      "高コスパ"
+    ],
+    "officialUrl": "https://juangil.es/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 42,
+    "status": "published",
+    "name": "コノスル カベルネ・ソーヴィニヨン レゼルヴァ・エスペシャル",
+    "nameOriginal": "Cono Sur Cabernet Sauvignon Reserva Especial",
+    "producer": "ヴィーニャ・コノスル (Viña Cono Sur)",
+    "vintage": "2011",
+    "type": "red",
+    "regionSlug": "chile-argentina",
+    "appellation": "チリ / マイポ・ヴァレー",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約1,400円〜1,900円（ビシクレタは1,000円前後）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第25巻・番外コラム",
+    "volumeNum": 25,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "毎日気軽に楽しめる自転車ラベルの優等生",
+    "storySummary": "畑へ自転車で通う農夫への敬意を込めたラベルで知られるチリの革新派ワイナリー。1,000円〜1,000円台後半という日常価格でありながら品種特性と樽熟成のバランスが見事で、ワイン初心者の最初の一歩として高い支持を集める。",
+    "tastingNotes": "カシスやプラムの豊かな果実味に、ユーカリやミントの爽やかさとトースト樽の香り。しっかりとした骨格と親しみやすい後味。",
+    "mariage": "牛サイコロステーキ、ミートソースパスタ、唐揚げ",
+    "searchKeyword": "コノスル カベルネ レゼルヴァ エスペシャル",
+    "tags": [
+      "安旨ワイン",
+      "1000円台名品",
+      "チリ",
+      "デイリーワイン"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 43,
+    "status": "published",
+    "name": "デル・スール カベルネ・ソーヴィニヨン レゼルヴァ",
+    "nameOriginal": "Del Sur Cabernet Sauvignon Reserva",
+    "producer": "ロンコミージャ / ペドリガル家 (Viña Del Pedregal)",
+    "vintage": "2012",
+    "type": "red",
+    "regionSlug": "chile-argentina",
+    "appellation": "チリ / マウレ・ヴァレー（ロンコミージャ）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン 100%"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約1,200円〜1,600円",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 コラム・安旨ワイン特集",
+    "volumeNum": 29,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "南十字星の大地を駆ける鳥エミュー（レア）のデイリーワイン",
+    "storySummary": "1825年から続くチリの名門ペドリガル家が手がける『南（デル・スール）』の名を持つ定番コスパシリーズ。千円台前半ながらフレンチ＆アメリカンオーク熟成によるリッチな風味を備え、家飲みワインの定番として定着した。",
+    "tastingNotes": "熟したカシスやブラックチェリーに、バニラやチョコレートの甘い樽香が心地よく溶け込むまろやかなミディアム〜フルボディ。",
+    "mariage": "照り焼きチキン、牛丼、ピザ・マルゲリータ",
+    "searchKeyword": "デル スール カベルネ レゼルヴァ",
+    "tags": [
+      "安旨ワイン",
+      "1000円台名品",
+      "チリ",
+      "家飲み定番"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 44,
+    "status": "published",
+    "name": "グレイス甲州",
+    "nameOriginal": "Grace Koshu",
+    "producer": "中央葡萄酒 / グレイスワイン (Grace Wine)",
+    "vintage": "2011",
+    "type": "white",
+    "regionSlug": "japan",
+    "appellation": "日本 / GI山梨（勝沼町・茅ヶ岳山麓）",
+    "grapes": [
+      "甲州 100%"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約2,800円〜3,800円",
+    "series": [
+      "original",
+      "mariage"
+    ],
+    "volumeInfo": "神の雫 第39巻（日本ワイン編）",
+    "volumeNum": 39,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "名水のごとく澄み渡る、日本の四季とわびさびの結晶",
+    "storySummary": "1923年創業の山梨・勝沼の名門「中央葡萄酒」が造り、デキャンター世界ワインコンクールでも金賞を重ねて『Koshu』の名を世界に轟かせた立役者。日本の清らかな水と繊細な出汁文化にこれ以上なく寄り添う白ワイン。",
+    "tastingNotes": "すだちや柚子、白桃、白い花と火打石のような清涼なミネラル。凛とした酸と旨味を伴うほのかな渋みが後口を清らかに引き締める。",
+    "mariage": "白身魚の刺身（鯛の昆布締め）、出汁巻き卵、天ぷら、湯豆腐",
+    "searchKeyword": "中央葡萄酒 グレイス 甲州",
+    "tags": [
+      "日本ワイン",
+      "山梨・勝沼",
+      "甲州100%",
+      "和食マリアージュ"
+    ],
+    "officialUrl": "https://www.grace-wine.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 45,
+    "status": "published",
+    "name": "五一わいん 桔梗ヶ原メルロ",
+    "nameOriginal": "Goichi Wine Kikyogahara Merlot",
+    "producer": "林農園 / 五一わいん (Hayashi Farm)",
+    "vintage": "2009",
+    "type": "red",
+    "regionSlug": "japan",
+    "appellation": "日本 / GI長野（塩尻市桔梗ヶ原）",
+    "grapes": [
+      "メルロー 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約4,500円〜11,000円（エステート〜スペシャルのグレードによる）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第39巻（日本ワイン編）",
+    "volumeNum": 39,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "信州・桔梗ヶ原の凍てつく大地に根を下ろした日本メルローの原点",
+    "storySummary": "1951年に創業者・林五一氏が長野県塩尻市桔梗ヶ原にメルローを植栽し、凍害や鳥害を乗り越えて日本赤ワインの評価を世界レベルへと押し上げた歴史的パイオニア。日本の風土が生むしなやかで気品あるメルローの原点。",
+    "tastingNotes": "熟したプラムやブルーベリー、杉や腐葉土、穏やかなバニラと丁子の香り。きめ細かなタンニンと日本ワインならではの繊細な酸。",
+    "mariage": "信州牛のロースト、鴨南蛮そば、きのこのすき焼き",
+    "searchKeyword": "五一わいん 桔梗ヶ原 メルロ",
+    "tags": [
+      "日本ワイン",
+      "長野・桔梗ヶ原",
+      "メルロー",
+      "歴史的銘醸"
+    ],
+    "officialUrl": "https://www.goichiwine.co.jp/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 46,
+    "status": "published",
+    "name": "登美（赤）",
+    "nameOriginal": "Tomi Red",
+    "producer": "サントリー登美の丘ワイナリー (Suntory Tomi no Oka Winery)",
+    "vintage": "2008",
+    "type": "red",
+    "regionSlug": "japan",
+    "appellation": "日本 / 山梨県甲斐市 登美の丘（自社畑100%）",
+    "grapes": [
+      "プティ・ヴェルド",
+      "カベルネ・ソーヴィニヨン",
+      "メルロー"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約16,000円〜22,000円（登美の丘 赤は約5,500円〜）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第39巻（日本ワイン編）",
+    "volumeNum": 39,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "富士山を望む高台で100年の歳月が磨き上げた日本のグラン・ヴァン",
+    "storySummary": "標高600mに広がる自家ブドウ園の厳選区画のみから徹底した収量制限で醸される、サントリー日本ワインの最高峰フラッグシップ。力強さではなく日本ならではの優美な調和を追求したエレガントな赤。",
+    "tastingNotes": "カシスや野苺、すみれ、白檀や上品なオーク樽が溶け合う静謐なアロマ。緻密なタンニンと気品に満ちた長いアフターテイスト。",
+    "mariage": "和牛ヒレ肉のステーキ、うなぎの白焼き・蒲焼き、鴨の治部煮",
+    "searchKeyword": "サントリー 登美 赤 ワイン",
+    "tags": [
+      "日本ワイン最高峰",
+      "山梨・登美の丘",
+      "第39巻登場"
+    ],
+    "officialUrl": "https://www.suntory.co.jp/wine/nihon/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 47,
+    "status": "published",
+    "name": "ドメーヌ・ソガ サンシミ（シャルドネ / メルロ）",
+    "nameOriginal": "Domaine Sogga Sans Chimie",
+    "producer": "小布施ワイナリー (Obuse Winery / 曽我彰彦)",
+    "vintage": "2011",
+    "type": "white",
+    "regionSlug": "japan",
+    "appellation": "日本 / GI長野（上高井郡小布施町）",
+    "grapes": [
+      "シャルドネ 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約4,000円〜6,500円（特約店中心・希少）",
+    "series": [
+      "original"
+    ],
+    "volumeInfo": "神の雫 第40巻（日本ワイン編）",
+    "volumeNum": 40,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "ブルゴーニュの魂を信州・小布施の土に刻む孤高のヴィニュロン",
+    "storySummary": "ブルゴーニュ修行を経た曽我彰彦氏が、補糖・補酸を行わない「サンシミ（化学的な手を加えない）」の哲学で自園ブドウから醸す長野の至宝。ラベル裏面に綴られる熱い哲学とともに、現代日本ワインの熱狂を牽引する存在。",
+    "tastingNotes": "リンゴや和梨、白い花、清らかな湧水を思わせるミネラルと自然な旨味。無理のない伸びやかな酸が心地よく広がる。",
+    "mariage": "信州サーモンのマリネ、山菜の天ぷら、鶏肉の塩麹焼き",
+    "searchKeyword": "小布施ワイナリー ドメーヌ ソガ",
+    "tags": [
+      "日本ワイン",
+      "長野・小布施",
+      "自然派哲学",
+      "入手困難"
+    ],
+    "officialUrl": "https://obusewinery.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 48,
+    "status": "published",
+    "name": "シャトー・オーゾンヌ",
+    "nameOriginal": "Château Ausone",
+    "producer": "シャトー・オーゾンヌ (Château Ausone)",
+    "vintage": "1982",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー右岸 AOCサンテミリオン",
+    "grapes": [
+      "カベルネ・フラン 約55%",
+      "メルロー 約45%"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約150,000円〜300,000円",
+    "series": [
+      "original",
+      "mariage"
+    ],
+    "volumeInfo": "神の雫 第44巻 / マリアージュ 第26巻",
+    "volumeNum": 44,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "古代ローマの詩人の名を冠し、豊多香すら惑わせた石灰岩壁の秘宝",
+    "storySummary": "シュヴァル・ブランと双璧をなすサンテミリオン最高峰。わずか7haの急斜面の石灰岩畑から極少量のみ造られ、神咲豊多香自身が『神の雫』を選ぶ際に最後までシュヴァル・ブランと迷った「最大のミスリードにしてもう一つの頂」として描かれた。",
+    "tastingNotes": "スミレ、ブルーベリー、砕いた石灰岩の強烈なミネラルと気高いスパイス。100年の熟成に耐えうる圧倒的な密度と孤高の気品。",
+    "mariage": "仔鳩のロースト トリュフ添え、熟成赤身肉のグリル",
+    "searchKeyword": "シャトー オーゾンヌ サンテミリオン",
+    "tags": [
+      "サンテミリオン最高峰",
+      "ボルドー右岸",
+      "8大シャトー"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 49,
+    "status": "published",
+    "name": "ボルゲリ・ロッソ",
+    "nameOriginal": "Bolgheri Rosso",
+    "producer": "レ・マッキオーレ (Le Macchiole)",
+    "vintage": "2012",
+    "type": "red",
+    "regionSlug": "toscana",
+    "appellation": "イタリア / トスカーナ州 DOCボルゲリ",
+    "grapes": [
+      "メルロー",
+      "カベルネ・フラン",
+      "カベルネ・ソーヴィニヨン",
+      "シラー"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約3,600円〜4,800円",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第1巻",
+    "volumeNum": 101,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "ティレニア海の潮風が結ぶ「イカの塩辛×赤ワイン」の奇跡",
+    "storySummary": "『マリアージュ 〜神の雫 最終章〜』第1巻で読者の度肝を抜いたペアリングの主役。通常なら赤ワインと生臭くなりやすい「イカの塩辛」に対し、海辺の産地ボルゲリのミネラル感と熟成した塩辛のチーズのような発酵旨味が見事な化学反応を起こした。",
+    "tastingNotes": "チェリーやプラムの瑞々しい果実に、地中海ハーブ、ほのかな塩気とスパイスのニュアンス。滑らかなタンニンで食中に抜群の汎用性を発揮。",
+    "mariage": "【作中マリアージュ】熟成イカの塩辛、魚介のトマト煮込み（カチュッコ）",
+    "searchKeyword": "レ マッキオーレ ボルゲリ ロッソ",
+    "tags": [
+      "衝撃マリアージュ",
+      "イカの塩辛",
+      "マリアージュ1巻",
+      "ボルゲリ"
+    ],
+    "officialUrl": "https://www.lemacchiole.it/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 50,
+    "status": "published",
+    "name": "シャンパーニュ シャーマン ロゼ グラン・クリュ",
+    "nameOriginal": "Champagne Shaman Rosé Grand Cru",
+    "producer": "マルゲ・ペール・エ・フィス (Marguet Père et Fils)",
+    "vintage": "NV",
+    "type": "rose",
+    "regionSlug": "champagne",
+    "appellation": "フランス / AOCシャンパーニュ グラン・クリュ（アンボネイ＆ブジー）",
+    "grapes": [
+      "シャルドネ主体",
+      "ピノ・ノワール"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約11,000円〜15,000円",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第9巻（神の雫騎士団対決）",
+    "volumeNum": 109,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "大地と宇宙のリズムで醸す、夏野菜の太陽を包むロゼ泡",
+    "storySummary": "馬による耕作やビオディナミ・アロマテラピーを実践する自然派シャンパーニュの旗手ブノワ・マルゲの代表作。神の雫騎士団との4品マリアージュ対決で、プロヴァンスの家庭料理「ラタトゥイユ」の野菜の甘みと酸味を完璧に昇華させた。",
+    "tastingNotes": "野イチゴやブラッドオレンジ、ドライハーブとチョーク質の塩味。ドザージュ・ゼロ（無補糖）ならではのピュアで伸びやかな余韻。",
+    "mariage": "【作中マリアージュ】ラタトゥイユ、マグロのカルパッチョ、生ハムとイチジク",
+    "searchKeyword": "マルゲ シャーマン ロゼ シャンパーニュ",
+    "tags": [
+      "ラタトゥイユとマリアージュ",
+      "ビオディナミ",
+      "ロゼ・シャンパーニュ"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 51,
+    "status": "published",
+    "name": "クレイ・シェール シャルドネ",
+    "nameOriginal": "Clay Shales Chardonnay",
+    "producer": "クリスタルム (Crystallum)",
+    "vintage": "2014",
+    "type": "white",
+    "regionSlug": "oceania-world",
+    "appellation": "南アフリカ / ウォーカー・ベイ（ヘメル・アン・アード近郊）",
+    "grapes": [
+      "シャルドネ 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約6,500円〜8,500円",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第9巻（神の雫騎士団対決）",
+    "volumeNum": 109,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "南極海からの冷風が磨く、ブルゴーニュ特級に迫る南アの白",
+    "storySummary": "現代の南アフリカ・ファインワイン革命を象徴する兄弟ワイナリー「クリスタルム」のシャルドネ。騎士団対決の「鮭のヴァン・ブラン・ソース（白ワインバターソース）」に対し、冷涼な酸とリッチな樽感の黄金比を披露した。",
+    "tastingNotes": "レモンカード、白桃、火打石のスモーキーなミネラルと上品なナッツ香。引き締まった酸とクリーミーな質感が見事に同居する。",
+    "mariage": "【作中マリアージュ】サーモンのヴァン・ブラン・ソース、帆立のバターソテー",
+    "searchKeyword": "クリスタルム シャルドネ 南アフリカ",
+    "tags": [
+      "南アフリカ銘醸",
+      "魚料理マリアージュ",
+      "冷涼シャルドネ"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 52,
+    "status": "published",
+    "name": "イグレック（Y）ド・シャトー・ディケム",
+    "nameOriginal": "Y (Ygrec) de Château d'Yquem",
+    "producer": "シャトー・ディケム (Château d'Yquem)",
+    "vintage": "2015",
+    "type": "white",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / AOCボルドー（ソーテルヌの特別第1級シャトーによる辛口白）",
+    "grapes": [
+      "ソーヴィニヨン・ブラン",
+      "セミヨン"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約32,000円〜45,000円",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第15巻（四大中華対決）",
+    "volumeNum": 115,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "水蜜桃と白湯スープが絡み合う「生命の螺旋（DNA）」",
+    "storySummary": "貴腐ワインの帝王シャトー・ディケムが造る、極めて希少な辛口白ワイン『イグレック』。四大中華対決の「フカヒレの姿煮」に対し遠峰一青が選び、白桃のような芳醇な香りと重厚なボディが濃厚な白湯スープと一体化する極致を描いた。",
+    "tastingNotes": "白桃や洋梨、グレープフルーツ、白い花とほんのり甘いスパイスの華麗な香り。辛口でありながらディケムの血統を感じさせるグラマラスな余韻。",
+    "mariage": "【作中マリアージュ】フカヒレの姿煮、伊勢海老のクリームソース",
+    "searchKeyword": "イグレック シャトー ディケム",
+    "tags": [
+      "中華マリアージュ",
+      "フカヒレの姿煮",
+      "ディケムの辛口白"
+    ],
+    "officialUrl": "https://yquem.fr/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 53,
+    "status": "published",
+    "name": "シャトー・クリネ",
+    "nameOriginal": "Château Clinet",
+    "producer": "シャトー・クリネ (Château Clinet)",
+    "vintage": "2008",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー右岸 AOCポムロール",
+    "grapes": [
+      "メルロー 約85%",
+      "カベルネ・ソーヴィニヨン",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約16,000円〜25,000円",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第15巻（四大中華対決）",
+    "volumeNum": 115,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "大地の記憶を胸に大海原を跳ねる「イルカの飛翔」",
+    "storySummary": "パーカー100点獲得歴も持つポムロール屈指の名門。フカヒレの姿煮に対して雫があえて選んだ熟成赤ワインであり、熟成メルローの腐葉土やトリュフの旨味が海の滋養であるフカヒレのゼラチン質と溶け合う驚きのマリアージュを実現した。",
+    "tastingNotes": "熟したブラックプラム、黒トリュフ、腐葉土、ビターチョコとスミレの官能的な香り。ふくよかで丸みのあるタンニンが余韻を包む。",
+    "mariage": "【作中マリアージュ】フカヒレの姿煮（醤油・オイスターベース）、東坡肉（豚の角煮）",
+    "searchKeyword": "シャトー クリネ ポムロール",
+    "tags": [
+      "中華マリアージュ",
+      "フカヒレ×赤ワイン",
+      "ポムロール"
+    ],
+    "officialUrl": "https://www.chateauclinet.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 54,
+    "status": "published",
+    "name": "ローズ（ロゼ）",
+    "nameOriginal": "Shion Winery Rose (Rosé)",
+    "producer": "四恩醸造 (Shion Winery / 小林剛士)",
+    "vintage": "NV",
+    "type": "rose",
+    "regionSlug": "japan",
+    "appellation": "日本 / 山梨県山梨市牧丘町",
+    "grapes": [
+      "巨峰主体（マスカット・ベーリーA等ヴィンテージにより変動）"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約2,500円〜4,000円（現在は醸造家独立により希少アーカイブ）",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第19巻（日本料理・会席編）",
+    "volumeNum": 119,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "日本の家庭の食卓と繊細な出汁を優しく包む桜色の雫",
+    "storySummary": "北軽井沢のオーベルジュでの会席料理編で登場した日本の自然派ロゼ。ブドウ品種の先入観を外すため「薔薇」「クレマチス」など花のラベル名のみでリリースされ、和食の繊細な八寸やお椀にも寄り添う懐の深さを見せた。",
+    "tastingNotes": "いちごキャンディや綿菓子、梅や野の花の優しい香り。無濾過ならではのじんわりとした旨味と穏やかな酸が心身を癒やす。",
+    "mariage": "【作中マリアージュ】和食会席の八寸、肉じゃが、ちらし寿司",
+    "searchKeyword": "日本ワイン 自然派 ロゼ 山梨",
+    "tags": [
+      "和食マリアージュ",
+      "日本ワイン",
+      "ロゼワイン",
+      "自然派"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 55,
+    "status": "published",
+    "name": "パスカル シャルドネ",
+    "nameOriginal": "Cyclo Vineyard Pasquale Chardonnay",
+    "producer": "シクロ・ヴィンヤード (Cyclo Vineyard / 飯島規・祐子)",
+    "vintage": "2016",
+    "type": "white",
+    "regionSlug": "japan",
+    "appellation": "日本 / GI長野（東御市八重原・千曲川ワインバレー）",
+    "grapes": [
+      "シャルドネ 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約4,500円〜6,000円",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第19巻（北軽井沢・会席料理編）",
+    "volumeNum": 119,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "元自転車ロードレーサーが東御の粘土土壌から紡ぐ清らかな風",
+    "storySummary": "長野県東御市八重原の強粘土質土壌と長い日照時間を活かし、元プロ自転車選手の飯島氏が育てる自社畑100%シャルドネ。作中の北軽井沢編で、信州・浅間山麓の食材や繊細な和食と見事なテロワールの一致を見せた。",
+    "tastingNotes": "熟したリンゴや柑橘、白い花、清涼なハーブと硬質なミネラル感。樽香を抑えたクリーンで芯のある酸が食材の甘みを引き立てる。",
+    "mariage": "【作中マリアージュ】鮎や岩魚の塩焼き、信州野菜と湯葉の炊き合わせ",
+    "searchKeyword": "シクロ ヴィンヤード パスカル シャルドネ",
+    "tags": [
+      "日本ワイン",
+      "長野・東御市",
+      "千曲川ワインバレー",
+      "和食マリアージュ"
+    ],
+    "officialUrl": "https://cyclovineyard.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 56,
+    "status": "published",
+    "name": "ナナ・ツ・モリ ピノ・ノワール",
+    "nameOriginal": "Nana-Tsu-Mori Pinot Noir",
+    "producer": "ドメーヌ・タカヒコ (Domaine Takahiko / 曽我貴彦)",
+    "vintage": "2016",
+    "type": "red",
+    "regionSlug": "japan",
+    "appellation": "日本 / GI北海道（余市町登地区 ナナツモリ）",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約30,000円〜80,000円（定価は5千円台だが世界的人気で入手極めて困難）",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第20巻",
+    "volumeNum": 120,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "日本の森と「出汁（UMAMI）」が共鳴する余市の奇跡",
+    "storySummary": "北海道・余市で全房発酵と野生酵母にこだわり、世界ベストレストラン『ノーマ（Noma）』にもオンリストされた日本ピノ・ノワールの象徴。鰹や昆布、椎茸の「出汁」と共鳴する唯一無二の旨味系ピノ・ノワールとして世界の注目を集める。",
+    "tastingNotes": "梅や紫蘇、野イチゴ、乾燥ポルチーニ茸、森の落ち葉と紅茶の妖艶な香り。旨味がじわじわと広がる繊細かつ奥深い余韻。",
+    "mariage": "【出汁マリアージュ】鴨と九条ねぎの鍋、松茸や舞茸の土瓶蒸し、地鶏の炭火焼",
+    "searchKeyword": "ドメーヌ タカヒコ ナナツモリ",
+    "tags": [
+      "日本ワイン",
+      "北海道・余市",
+      "出汁マリアージュ",
+      "世界的カルト人気"
+    ],
+    "officialUrl": "https://www.takahiko.co.jp/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 57,
+    "status": "published",
+    "name": "アルガブランカ ブリリャンテ",
+    "nameOriginal": "Aruga Branca Brilhante",
+    "producer": "勝沼醸造 (Katsunuma Jozo)",
+    "vintage": "2014",
+    "type": "sparkling",
+    "regionSlug": "japan",
+    "appellation": "日本 / GI山梨（甲州市勝沼町）",
+    "grapes": [
+      "甲州 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約5,500円〜6,800円（辛口スティル『クラレーザ』は約2,300円）",
+    "series": [
+      "mariage",
+      "original"
+    ],
+    "volumeInfo": "マリアージュ 第26巻（最終巻） / 神の雫 第26巻",
+    "volumeNum": 125,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "封印された愛と記憶を優しく解き放つ、輝く日本の泡",
+    "storySummary": "日本固有品種「甲州」のみを用い、シャンパーニュと同じ瓶内二次発酵で造られる勝沼醸造の傑作スパークリング。本編と最終章『マリアージュ』第26巻の双方で、神咲豊多香のかつてのマドンナ・エリーゼの心を解きほぐす重要な鍵として登場した。",
+    "tastingNotes": "和柑橘（かぼす・柚子）や白い花、酵母由来の焼きたてパンの繊細な香り。きめ細かな泡立ちと補糖に頼らないドライで清冽なキレ。",
+    "mariage": "握り寿司（白身・貝類）、鱧の湯引き、天ぷら盛り合わせ",
+    "searchKeyword": "勝沼醸造 アルガブランカ ブリリャンテ",
+    "tags": [
+      "日本ワイン",
+      "瓶内二次発酵",
+      "甲州スパークリング",
+      "最終巻重要ワイン"
+    ],
+    "officialUrl": "https://www.katsunuma-winery.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 58,
+    "status": "published",
+    "name": "ゲヴュルツトラミネール ヴァンダンジュ・タルディヴ",
+    "nameOriginal": "Gewurztraminer Vendanges Tardives",
+    "producer": "トリンバック (Maison Trimbach)",
+    "vintage": "2011",
+    "type": "sweet",
+    "regionSlug": "rhone-france",
+    "appellation": "フランス / アルザス AOCアルザス（遅摘み）",
+    "grapes": [
+      "ゲヴュルツトラミネール 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約6,500円〜9,500円（通常キュヴェは約3,200円〜）",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第14巻（中華・スパイス料理編）",
+    "volumeNum": 114,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "ライチと薔薇の芳香が誘うオリエンタルな宮廷の宴",
+    "storySummary": "1626年創業のアルザスの名門トリンバックが完熟遅摘みブドウから造る芳醇な1本。八角や五香粉が香る本格中華やエスニック料理に対して、ゲヴュルツトラミネールの華やかなライチ香と上品な甘みが最高の架け橋となることを示した。",
+    "tastingNotes": "完熟ライチ、ダマスクローズ、マンゴー、ジンジャーと白胡椒の圧倒的に華やかなアロマ。気品ある甘みとトリンバックらしい綺麗な酸。",
+    "mariage": "【作中マリアージュ】北京ダック、酢豚、ウォッシュチーズ（マンステール）",
+    "searchKeyword": "トリンバック ゲヴュルツトラミネール",
+    "tags": [
+      "アルザス",
+      "遅摘みワイン",
+      "中華・エスニックに合う"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 59,
+    "status": "published",
+    "name": "バローロ・キナート",
+    "nameOriginal": "Barolo Chinato",
+    "producer": "カッペッラーノ (Cappellano)",
+    "vintage": "NV",
+    "type": "sweet",
+    "regionSlug": "piemonte",
+    "appellation": "イタリア / ピエモンテ DOCGバローロ・キナート",
+    "grapes": [
+      "ネッビオーロ 100%（キナ皮・ハーブ・スパイス浸漬）"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約9,000円〜13,000円",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第9巻（デザート・チョコレート対決）",
+    "volumeNum": 109,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "カカオのほろ苦さと溶け合う、薬剤師が生んだピエモンテの秘薬",
+    "storySummary": "19世紀末に薬剤師でもあったジュゼッペ・カッペッラーノが考案した、バローロにキナの樹皮や数十種の秘伝スパイス・ハーブを漬け込んだアロマタイズド・ワイン。ワイン合わせ最難関のひとつ「濃厚ガトーショコラ」に対する究極の解答。",
+    "tastingNotes": "ダークチェリー、シナモン、クローブ、リンドウの根、オレンジピールの複雑怪奇な香り。甘美さの奥に心地よい薬草のビター感が響く。",
+    "mariage": "【作中マリアージュ】濃厚ガトーショコラ、ハイカカオのビターチョコレート",
+    "searchKeyword": "バローロ キナート カッペッラーノ",
+    "tags": [
+      "チョコレートとマリアージュ",
+      "デザートワイン",
+      "ピエモンテ秘酒"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 60,
+    "status": "published",
+    "name": "カテナ・サパータ マルベック・アルヘンティーノ",
+    "nameOriginal": "Catena Zapata Malbec Argentino",
+    "producer": "ボデガス・カテナ・サパータ (Bodega Catena Zapata)",
+    "vintage": "2014",
+    "type": "red",
+    "regionSlug": "chile-argentina",
+    "appellation": "アルゼンチン / メンドーサ",
+    "grapes": [
+      "マルベック 100%"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約16,000円〜22,000円（カテナ・マルベックは約2,600円〜）",
+    "series": [
+      "mariage"
+    ],
+    "volumeInfo": "マリアージュ 第11巻（肉料理マリアージュ編）",
+    "volumeNum": 111,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "アンデス標高1,500mの太陽を浴びて甦ったマルベックの叙事詩",
+    "storySummary": "欧州でフィロキセラにより衰退したマルベック種がアンデスの高地メンドーサで不死鳥のように復活した歴史を4人の女性像ラベルに描いた傑作。炭火で豪快に焼き上げた赤身牛肉（アサード）の肉汁を100%受け止める至高の赤。",
+    "tastingNotes": "濃紫の色調。スミレの花、ブラックベリー、ブルーベリーリキュール、カカオと黒胡椒。濃密でありながら高地由来の涼やかな酸が光る。",
+    "mariage": "【肉マリアージュ】赤身牛肉の炭火焼（アルゼンチン風アサード）、Tボーンステーキ",
+    "searchKeyword": "カテナ サパータ マルベック",
+    "tags": [
+      "アルゼンチン最高峰",
+      "赤身肉マリアージュ",
+      "高地マルベック"
+    ],
+    "officialUrl": "https://catenazapata.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 61,
+    "status": "published",
+    "name": "クラウディ・ベイ ソーヴィニヨン・ブラン",
+    "nameOriginal": "Cloudy Bay Sauvignon Blanc",
+    "producer": "クラウディ・ベイ (Cloudy Bay)",
+    "vintage": "2017",
+    "type": "white",
+    "regionSlug": "oceania-world",
+    "appellation": "ニュージーランド / 南島 マールボロ",
+    "grapes": [
+      "ソーヴィニヨン・ブラン 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約4,200円〜5,200円",
+    "series": [
+      "mariage",
+      "original"
+    ],
+    "volumeInfo": "マリアージュ 第6巻",
+    "volumeNum": 106,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "雲のたなびく入江から吹き抜けるハーブと柑橘の疾風",
+    "storySummary": "ニュージーランド・マールボロの名を世界地図に刻んだ伝説的白ワイン。グラスに注いだ瞬間に弾けるパッションフルーツと刈りたてのハーブの香りは、香味野菜やグリーンハーブを使った魚介料理と驚くべき同調を見せる。",
+    "tastingNotes": "パッションフルーツ、ピンクグレープフルーツ、ライム、レモングラスの鮮烈なアロマ。クリスプで爽快な酸とクリーンなミネラル。",
+    "mariage": "真鯛とハーブのカルパッチョ、パクチーを添えたエスニック春巻き、アスパラガス",
+    "searchKeyword": "クラウディ ベイ ソーヴィニヨン ブラン",
+    "tags": [
+      "ニュージーランド代表",
+      "爽快白ワイン",
+      "ハーブ＆魚介"
+    ],
+    "officialUrl": "https://www.cloudybay.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 62,
+    "status": "published",
+    "name": "ペンフォールズ グランジ",
+    "nameOriginal": "Penfolds Grange (Bin 95)",
+    "producer": "ペンフォールズ (Penfolds)",
+    "vintage": "2008",
+    "type": "red",
+    "regionSlug": "oceania-world",
+    "appellation": "オーストラリア / 南オーストラリア州（バロッサ・ヴァレー主体マルチリージョン）",
+    "grapes": [
+      "シラーズ 約96〜100%",
+      "カベルネ・ソーヴィニヨン 少量"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約100,000円〜140,000円",
+    "series": [
+      "mariage",
+      "original"
+    ],
+    "volumeInfo": "マリアージュ 第22巻",
+    "volumeNum": 122,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "南オーストラリアの文化財に指定された不屈のモンスター・シラーズ",
+    "storySummary": "初代醸造責任者マックス・シューベルトが周囲の批判に屈せず秘密裏に造り続け、今や南半球で最も偉大なワインとして文化財登録されるに至った豪州の至宝。複数産地の最良シラーズをブレンドする独自の美学が結晶している。",
+    "tastingNotes": "ブラックベリー、リコリス（甘草）、ダークチョコ、スターアニス、アメリカンオーク新樽の豪奢な香り。圧倒的な凝縮感と数十年続く生命力。",
+    "mariage": "熟成和牛の炭火グリル、鹿やカンガルーのロースト ベリー＆赤ワインソース",
+    "searchKeyword": "ペンフォールズ グランジ",
+    "tags": [
+      "オーストラリア最高峰",
+      "パーカー100点常連",
+      "シラーズ"
+    ],
+    "officialUrl": "https://www.penfolds.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 63,
+    "status": "published",
+    "name": "シャンボール・ミュジニー プルミエ・クリュ レ・シャルム",
+    "nameOriginal": "Chambolle-Musigny 1er Cru Les Charmes",
+    "producer": "ドメーヌ・アミオ・セルヴェル (Domaine Amiot-Servelle)",
+    "vintage": "2018",
+    "type": "red",
+    "regionSlug": "bourgogne",
+    "appellation": "フランス / ブルゴーニュ AOCシャンボール・ミュジニー 1級",
+    "grapes": [
+      "ピノ・ノワール 100%"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約24,000円〜35,000円",
+    "series": [
+      "deuxieme"
+    ],
+    "volumeInfo": "神の雫 deuxième 第1巻",
+    "volumeNum": 201,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "パリの空の下で新世代の才能が目覚める優美なピノ・ノワール",
+    "storySummary": "最終章から18年後を描く続編『神の雫 deuxième』において、遠峰一青の忘れ形見である少女・遠峰青夜（せいや）が驚異的な嗅覚と表現力を発揮するパリの舞台を象徴するブルゴーニュ1級ワイン。ビオロジック栽培による清らかな気品が光る。",
+    "tastingNotes": "ラズベリーやチェリーの花、芍薬、細やかなスパイスと石灰質のエレガントなミネラル。「魅力（シャルム）」の名にふさわしい優美な余韻。",
+    "mariage": "仔牛のロティ、合鴨のロースト オレンジ風味",
+    "searchKeyword": "アミオ セルヴェル シャンボール ミュジニー レ シャルム",
+    "tags": [
+      "deuxième登場",
+      "シャンボール1級",
+      "遠峰青夜",
+      "ビオロジック"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 64,
+    "status": "published",
+    "name": "シャトー・マルゴー",
+    "nameOriginal": "Château Margaux",
+    "producer": "シャトー・マルゴー (Château Margaux)",
+    "vintage": "2015",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCマルゴー（メドック格付け第1級）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン主体",
+      "メルロー",
+      "プティ・ヴェルド",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "cult",
+    "priceEstimate": "約130,000円〜280,000円",
+    "series": [
+      "deuxieme",
+      "original"
+    ],
+    "volumeInfo": "神の雫 deuxième 第2巻 / 神の雫 本編登場",
+    "volumeNum": 202,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "ベルベットのドレスを纏った「ボルドーの女王」",
+    "storySummary": "文豪ヘミングウェイも愛した5大シャトー最も女性的かつ優雅な第1級シャトー。特に名醸造家ポール・ポンタリエ氏の遺作となった2015年は歴史的名作と称され、WIC世界大会の舞台でもその圧倒的な気品を放つ。",
+    "tastingNotes": "スミレの花束、カシス、黒トリュフ、シダーウッドの高貴極まる香り。鉄の拳をベルベットの手袋で包んだような究極のエレガンス。",
+    "mariage": "仔羊のロースト トリュフ添え、牛ヒレ肉のシャトーブリアン",
+    "searchKeyword": "シャトー マルゴー",
+    "tags": [
+      "5大シャトー",
+      "メドック格付け1級",
+      "ボルドーの女王",
+      "deuxième登場"
+    ],
+    "officialUrl": "https://www.chateau-margaux.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 65,
+    "status": "published",
+    "name": "シャンパーニュ ドン・ペリニヨン ヴィンテージ",
+    "nameOriginal": "Champagne Dom Pérignon Vintage",
+    "producer": "モエ・エ・シャンドン (Dom Pérignon)",
+    "vintage": "2012",
+    "type": "sparkling",
+    "regionSlug": "champagne",
+    "appellation": "フランス / AOCシャンパーニュ",
+    "grapes": [
+      "シャルドネ",
+      "ピノ・ノワール"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約32,000円〜42,000円",
+    "series": [
+      "deuxieme",
+      "original"
+    ],
+    "volumeInfo": "神の雫 deuxième 第2巻 / 本編登場",
+    "volumeNum": 202,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "「私は星を飲んでいる」——時代と世代を繋ぐ祝祭の泡",
+    "storySummary": "シャンパーニュの父ドン・ピエール・ペリニヨン修道士の名を冠し、作柄の良い年のブドウのみで造られる世界一有名なプレステージ・シャンパーニュ。本編での華やかな場面から『deuxième』での大団円まで、物語の節目を祝福する一杯。",
+    "tastingNotes": "白桃や柑橘、ブリオッシュ、ローストアーモンドとスモーキーなミネラル感。ピノ・ノワールの力強さとシャルドネの緊張感が完璧な調和を描く。",
+    "mariage": "オマール海老のポワレ、真鯛のポワレ シャンパーニュソース、天ぷら",
+    "searchKeyword": "ドン ペリニヨン ヴィンテージ",
+    "tags": [
+      "プレステージ・シャンパーニュ",
+      "祝祭の一杯",
+      "deuxième登場"
+    ],
+    "officialUrl": "https://www.domperignon.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 66,
+    "status": "published",
+    "name": "ベガ・シシリア ウニコ",
+    "nameOriginal": "Vega Sicilia Único",
+    "producer": "ボデガス・ベガ・シシリア (Bodegas Vega Sicilia)",
+    "vintage": "1999",
+    "type": "red",
+    "regionSlug": "spain",
+    "appellation": "スペイン / カスティーリャ・イ・レオン DOリベラ・デル・ドゥエロ",
+    "grapes": [
+      "ティント・フィノ（テンプラニーリョ）主体",
+      "カベルネ・ソーヴィニヨン"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約68,000円〜98,000円",
+    "series": [
+      "drops-of-god",
+      "original"
+    ],
+    "volumeInfo": "ドラマ『Drops of God』シーズン1（第1の試練）",
+    "volumeNum": 301,
+    "apostleRank": "trial-1",
+    "apostleLabel": "Drops of God 第1の試練",
+    "motif": "10年の眠りを経て目覚める「スペインのロマネ・コンティ」",
+    "storySummary": "最低でも10年以上の樽＆瓶熟成を経てから出荷されるスペイン最高峰の至宝。Apple TV+ / Hulu版ドラマ『Drops of God』シーズン1の第1の試練において、カミーユと一青がブラインドの1杯からシュヴァル・ブランと並び最後まで特定を競った運命のボトル。",
+    "tastingNotes": "熟した黒イチジク、ブラックチェリー、シダー、シガー、トリュフとバルサミコの荘厳な熟成香。圧倒的な気品と長寿を誇る唯一無二（ウニコ）の味わい。",
+    "mariage": "仔羊のロースト（レチャソ・アサード）、熟成イベリコハム、ジビエ料理",
+    "searchKeyword": "ベガ シシリア ウニコ",
+    "tags": [
+      "Drops of God",
+      "スペイン最高峰",
+      "10年長期熟成",
+      "第1の試練"
+    ],
+    "officialUrl": "https://www.temposvegasicilia.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 67,
+    "status": "published",
+    "name": "フオリピスタ ピノ・グリージョ",
+    "nameOriginal": "Fuoripista Pinot Grigio Vigneti delle Dolomiti",
+    "producer": "フォラドーリ (Foradori / Elisabetta Foradori)",
+    "vintage": "2015",
+    "type": "orange",
+    "regionSlug": "italy-others",
+    "appellation": "イタリア / トレンティーノ＝アルト・アディジェ IGTヴィニェーティ・デッレ・ドロミティ",
+    "grapes": [
+      "ピノ・グリージョ 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約6,000円〜8,000円",
+    "series": [
+      "drops-of-god"
+    ],
+    "volumeInfo": "ドラマ『Drops of God』シーズン1（第2の試練・正解ワイン）",
+    "volumeNum": 302,
+    "apostleRank": "trial-2",
+    "apostleLabel": "Drops of God 第2の試練",
+    "motif": "17世紀の静物画『果物籠』と大地を繋ぐアンフォラの琥珀",
+    "storySummary": "国際エミー賞受賞ドラマ『Drops of God』第2の試練で、17世紀の女性画家フェーデ・ガラツィアの絵画と「Link（絆）」という手がかりからカミーユが導き出した勝利のワイン。スペイン製粘土壺ティナハ（アンフォラ）で果皮ごと8ヶ月醸す美しいロゼ〜琥珀色の自然派ワイン。",
+    "tastingNotes": "黄桃やマルメロ（かりん）、ジャスミン、ブラッドオレンジと紅茶葉のアロマ。果皮浸漬由来の心地よいタンニンとドロミテ山麓の清冽なミネラル。",
+    "mariage": "生ハムと白桃、豚肉のハーブロースト、根菜のグリル",
+    "searchKeyword": "フォラドーリ フオリピスタ ピノ グリージョ",
+    "tags": [
+      "Drops of God",
+      "第2の試練正解",
+      "オレンジワイン",
+      "アンフォラ熟成"
+    ],
+    "officialUrl": "https://www.agricolaforadori.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 68,
+    "status": "published",
+    "name": "シャトーヌフ・デュ・パプ ルージュ",
+    "nameOriginal": "Châteauneuf-du-Pape Rouge",
+    "producer": "シャトー・ド・ボーカステル (Château de Beaucastel)",
+    "vintage": "2009",
+    "type": "red",
+    "regionSlug": "rhone-france",
+    "appellation": "フランス / 南部ローヌ AOCシャトーヌフ・デュ・パプ",
+    "grapes": [
+      "ムールヴェードル 30%",
+      "グルナッシュ 30%",
+      "シラー 10%",
+      "クノワーズほか全13法定品種"
+    ],
+    "priceTier": "premium",
+    "priceEstimate": "約13,000円〜18,000円",
+    "series": [
+      "drops-of-god",
+      "original"
+    ],
+    "volumeInfo": "ドラマ『Drops of God』シーズン1 / 神の雫 本編登場",
+    "volumeNum": 303,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "丸石の大地で13品種すべてが奏でる南仏のオーケストラ",
+    "storySummary": "AOCシャトーヌフ・デュ・パプで認められた13種類すべてのブドウ品種を今も栽培・ブレンドし続けるペラン家の名門。ドラマ『Drops of God』でカミーユが南仏シャトーでの幼少期の記憶と嗅覚を呼び覚ます過程でも象徴的に描かれる。",
+    "tastingNotes": "ブラックチェリー、プラム、プロヴァンスハーブ、黒トリュフとなめし革の重層的な香り。ムールヴェードル比率の高さが生む骨格と長熟性。",
+    "mariage": "仔羊の香草ロースト、牛すね肉の赤ワイン煮（ドーブ・プロヴァンサル）",
+    "searchKeyword": "シャトー ド ボーカステル シャトーヌフ デュ パプ",
+    "tags": [
+      "Drops of God",
+      "13品種ブレンド",
+      "シャトーヌフ代表格"
+    ],
+    "officialUrl": "https://www.beaucastel.com/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 69,
+    "status": "published",
+    "name": "バローロ ロッケ・デッラヌンツィアータ",
+    "nameOriginal": "Barolo Rocche dell'Annunziata",
+    "producer": "ロレンツォ・アコマッソ (Lorenzo Accomasso)",
+    "vintage": "2011",
+    "type": "red",
+    "regionSlug": "piemonte",
+    "appellation": "イタリア / ピエモンテ DOCGバローロ（ラ・モッラ村）",
+    "grapes": [
+      "ネッビオーロ 100%"
+    ],
+    "priceTier": "luxury",
+    "priceEstimate": "約45,000円〜80,000円（極少量生産）",
+    "series": [
+      "drops-of-god",
+      "original"
+    ],
+    "volumeInfo": "ドラマ『Drops of God』シーズン1 / 本編イタリア編言及",
+    "volumeNum": 304,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "生涯をひとつの丘に捧げた老ヴィニュロンの魂",
+    "storySummary": "ラ・モッラ村の名畑ロッケにおいて、半世紀以上にわたりたった一人で伝統的なバローロ造りを貫いてきた生きる伝説アコマッソ氏のワイン。効率や商業主義とは無縁の手仕事が生む感動の雫として、物語のテロワール観を体現する。",
+    "tastingNotes": "ドライローズ、スミレ、チェリー、白トリュフと枯葉の滋味深いブーケ。古典派の厳格さの奥に、造り手の温かな人間味が滲む。",
+    "mariage": "牛肉の赤ワイン煮込み、熟成チーズ、トリュフ料理",
+    "searchKeyword": "バローロ ロッケ デッラヌンツィアータ",
+    "tags": [
+      "Drops of God",
+      "古典派バローロ",
+      "職人の極致"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 70,
+    "status": "published",
+    "name": "サペラヴィ（クヴェヴリ醸造）",
+    "nameOriginal": "Pheasant's Tears Saperavi Qvevri",
+    "producer": "フェザンツ・ティアーズ (Pheasant's Tears)",
+    "vintage": "2019",
+    "type": "red",
+    "regionSlug": "oceania-world",
+    "appellation": "ジョージア / カヘティ地方（シグナギ）",
+    "grapes": [
+      "サペラヴィ 100%"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約3,600円〜4,800円",
+    "series": [
+      "drops-of-god"
+    ],
+    "volumeInfo": "ドラマ『Drops of God』シーズン2（ワイン起源探求編）",
+    "volumeNum": 305,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "8000年の眠りから響く「キジの涙」と地中の壺クヴェヴリの鼓動",
+    "storySummary": "「あまりに美味しくてキジも涙を流す」というジョージアの民話に由来する自然派ワイナリー。ドラマ『Drops of God』シーズン2のテーマである「世界最高のワインの起源」において鍵となる、ユネスコ無形文化遺産・地中に埋めた素焼き壺（クヴェヴリ）醸造の象徴。",
+    "tastingNotes": "ザクロやブラックマルベリー、黒胡椒、土とスモークの野性的かつピュアな香り。果皮と種からの力強いタンニンと大地のエネルギー。",
+    "mariage": "シュクメルリ（鶏肉のガーリッククリーム煮）、ラムの串焼き（ムツヴァディ）",
+    "searchKeyword": "フェザンツ ティアーズ サペラヴィ ジョージア",
+    "tags": [
+      "Drops of God S2",
+      "ジョージアワイン",
+      "クヴェヴリ醸造",
+      "ワイン発祥の地"
+    ],
+    "officialUrl": "",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 71,
+    "status": "published",
+    "name": "タラシチス（アシルティコ・サントリーニ）",
+    "nameOriginal": "Thalassitis Santorini Assyrtiko",
+    "producer": "ガイア・ワインズ (Gaia Wines)",
+    "vintage": "2020",
+    "type": "white",
+    "regionSlug": "oceania-world",
+    "appellation": "ギリシャ / エーゲ海 PDOサントリーニ",
+    "grapes": [
+      "アシルティコ 100%"
+    ],
+    "priceTier": "mid",
+    "priceEstimate": "約5,500円〜7,200円",
+    "series": [
+      "drops-of-god"
+    ],
+    "volumeInfo": "ドラマ『Drops of God』シーズン2（地中海・古代品種編）",
+    "volumeNum": 306,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "火山の島とエーゲ海の潮風が鍛え上げた古代の結晶",
+    "storySummary": "強風からブドウを守るため籠のように枝を丸めて育てるサントリーニ島独自の仕立て（クルーラ）と、自根の古木アシルティコから生まれるギリシャ白の最高峰。ドラマ『Drops of God』シーズン2のヨーロッパ古来品種を巡る旅を象徴する1本。",
+    "tastingNotes": "シトラス、白い花、火打石と海塩を思わせる強烈なミネラル感。灼熱の島とは思えないレーザーのように鋭く爽快な酸。",
+    "mariage": "タコの炭火グリル オリーブオイル＆レモン、魚介のフリット、フェタチーズ",
+    "searchKeyword": "ガイア タラシチス サントリーニ アシルティコ",
+    "tags": [
+      "Drops of God S2",
+      "ギリシャワイン",
+      "火山性土壌",
+      "古代品種"
+    ],
+    "officialUrl": "https://gaiawines.gr/",
+    "addedAt": "2026-11-29"
+  },
+  {
+    "id": 72,
+    "status": "published",
+    "name": "シャトー・シトラン",
+    "nameOriginal": "Château Citran",
+    "producer": "シャトー・シトラン (Château Citran)",
+    "vintage": "2005",
+    "type": "red",
+    "regionSlug": "bordeaux",
+    "appellation": "フランス / ボルドー AOCオー・メドック（クリュ・ブルジョワ）",
+    "grapes": [
+      "カベルネ・ソーヴィニヨン",
+      "メルロー",
+      "カベルネ・フラン"
+    ],
+    "priceTier": "budget",
+    "priceEstimate": "約3,500円〜4,800円",
+    "series": [
+      "drama-2009",
+      "original"
+    ],
+    "volumeInfo": "2009年ドラマ版 序盤 / 神の雫 本編登場",
+    "volumeNum": 308,
+    "apostleRank": null,
+    "apostleLabel": "",
+    "motif": "庭園を優雅に歩く孔雀のエチケットと正統派メドックの品格",
+    "storySummary": "かつて日本人オーナー時代も経験し、美しい孔雀のラベルで親しまれる13世紀起源の名門クリュ・ブルジョワ。原作漫画と2009年テレビドラマ版の双方で登場し、手頃な予算で正統派ボルドー左岸の気品を味わえる定番として愛されている。",
+    "tastingNotes": "カシスやプラム、ほのかなバニラと杉の香り。オー・メドックらしい端正な酸と滑らかなタンニンのバランスが心地よい。",
+    "mariage": "ローストビーフ、牛赤身肉のステーキ、ハードチーズ",
+    "searchKeyword": "シャトー シトラン オー メドック",
+    "tags": [
+      "2009ドラマ登場",
+      "安旨ワイン",
+      "クリュ・ブルジョワ",
+      "孔雀ラベル"
+    ],
+    "officialUrl": "https://www.citran.com/",
+    "addedAt": "2026-11-29"
+  }
+]
