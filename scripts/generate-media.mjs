@@ -1,4 +1,4 @@
-// OGP画像 (1200x630) と PWA / Apple Touch アイコン PNG を生成して src/assets/ に保存するスクリプト
+// OGP画像 (1200x630 — Modern Wine Magazine Cover) と PWA アイコン PNG を生成するスクリプト
 // 実行: npm run media
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
@@ -22,52 +22,81 @@ const assetsDir = path.join(ROOT, 'src/assets');
 const tmp = mkdtempSync(path.join(tmpdir(), 'shizuku-media-'));
 
 const ogHtml = `<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,700;1,400&family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+JP:wght@500;700&family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
-body{width:1200px;height:630px;background:#220911;color:#FAF5EC;font-family:'Noto Sans JP',sans-serif;display:grid;place-items:center;
-  background-image:radial-gradient(circle at 82% 24%, rgba(158,36,64,.42), transparent 52%), radial-gradient(rgba(212,175,106,.08) 1px, transparent 1px);
-  background-size:100% 100%, 8px 8px}
-.frame{width:1124px;height:554px;border:1.5px solid rgba(212,175,106,.55);padding:52px 64px;display:grid;grid-template-columns:1fr auto;align-items:stretch;background:rgba(26,9,14,.55)}
-.left{display:flex;flex-direction:column;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:16px}
-.mark{width:54px;height:54px;border:1.5px solid #D4AF6A;border-radius:50%;background:#4A1220;display:grid;place-items:center;font-family:'Shippori Mincho',serif;font-size:24px;font-weight:700;color:#F6E5C0}
-.btxt{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;letter-spacing:.2em;color:#F8F1E5}
-.btxt small{display:block;font-family:'Noto Sans JP',sans-serif;font-size:12px;letter-spacing:.22em;color:#D4AF6A;margin-top:2px}
-.eyebrow{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;letter-spacing:.16em;color:#E2BE78;margin-bottom:12px}
-h1{font-family:'Shippori Mincho',serif;font-size:62px;line-height:1.28;letter-spacing:.04em;font-weight:700;color:#FFFDF9}
-.meta{display:flex;gap:42px;align-items:baseline;border-top:1px solid rgba(212,175,106,.32);padding-top:22px}
-.meta b{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600;margin-right:8px;color:#E8C988}
-.meta span{font-size:14px;color:#D6C6CA;letter-spacing:.08em}
-.tate{writing-mode:vertical-rl;font-family:'Shippori Mincho',serif;font-size:20px;letter-spacing:.46em;color:#D4AF6A;border-left:1px solid rgba(212,175,106,.32);padding-left:30px;align-self:center;height:390px}
+body{width:1200px;height:630px;background:#FAF8F4;color:#151215;font-family:'Noto Sans JP',sans-serif;display:flex;flex-direction:column}
+.topbar{background:#151215;color:#DFC488;padding:12px 48px;display:flex;justify-content:space-between;font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.26em;text-transform:uppercase}
+.spread{flex:1;display:grid;grid-template-columns:1.25fr 0.85fr;border-bottom:6px solid #6E1024}
+.left{padding:48px 52px;display:flex;flex-direction:column;justify-content:space-between;border-right:1.5px solid #151215}
+.mag-head{font-family:'Bodoni Moda',serif;font-size:34px;font-weight:700;letter-spacing:.08em;border-bottom:2px solid #151215;padding-bottom:14px;display:flex;justify-content:space-between;align-items:baseline;white-space:nowrap}
+.mag-head small{font-family:'Noto Sans JP',sans-serif;font-size:14px;letter-spacing:.16em;color:#7D1128;white-space:nowrap}
+.kicker{font-family:'Bodoni Moda',serif;font-style:italic;font-size:24px;color:#736870;margin-bottom:8px}
+h1{font-family:'Shippori Mincho',serif;font-size:54px;line-height:1.26;font-weight:700;color:#151215}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid #151215;padding-top:18px}
+.stats b{font-family:'Bodoni Moda',serif;font-size:40px;display:block;line-height:1;color:#7D1128}
+.stats span{font-size:12px;letter-spacing:.14em;color:#5E535B;text-transform:uppercase}
+.right{background:linear-gradient(165deg,#240B13 0%,#120A0E 100%);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:36px 28px 0;position:relative}
+.r-tag{position:absolute;top:28px;left:28px;right:28px;border:1px solid rgba(200,162,86,.45);padding:12px 16px;color:#F5ECE0;text-align:center}
+.r-tag b{font-family:'Cormorant Garamond',serif;letter-spacing:.22em;font-size:15px;color:#E2C383;display:block}
+.r-tag small{font-size:12px;color:#CBBBC0}
 </style></head><body>
-<div class="frame">
+<div class="topbar"><span>LES GOUTTES DE DIEU — WINE ARCHIVE</span><span>SPECIAL EDITION</span></div>
+<div class="spread">
   <div class="left">
-    <div class="brand"><div class="mark">雫</div><div class="btxt">SHIZUKU ARCHIVES<small>神の雫 ワイン大図鑑</small></div></div>
-    <div><p class="eyebrow">Les Gouttes de Dieu — Complete Wine Companion</p><h1>物語が紡いだ、<br>至高の一杯を辿る。</h1></div>
-    <div class="meta">
-      <div><b>${publishedCount}</b><span>WINES</span></div>
-      <div><b>${regions.length}</b><span>TERROIRS</span></div>
-      <div><b>${series.length}</b><span>SERIES</span></div>
-      <div><span>十二使徒・マリアージュ・ドラマ版網羅</span></div>
+    <div class="mag-head"><span>SHIZUKU ARCHIVES</span><small>神の雫 ワイン大図鑑</small></div>
+    <div>
+      <p class="kicker">The Complete Cuvée &amp; Etiquette Index</p>
+      <h1>一本のエチケットから、<br>神の雫の記憶を紐解く。</h1>
+    </div>
+    <div class="stats">
+      <div><b>${publishedCount}</b><span>Archived Cuvées</span></div>
+      <div><b>${regions.length}</b><span>World Terroirs</span></div>
+      <div><b>${series.length}</b><span>Series &amp; Drama</span></div>
     </div>
   </div>
-  <div class="tate">一滴に宿る、大地と人の記憶</div>
+  <div class="right">
+    <div class="r-tag"><b>THE TWELVE APOSTLES &amp; BEYOND</b><small>本編・マリアージュ・deuxième・ドラマ版網羅</small></div>
+    <svg width="340" height="390" viewBox="0 0 280 280">
+      <g transform="translate(22,42)">
+        <path d="M33 8h14v16c0 13 18 24 18 46v168H15V70c0-22 18-33 18-46V8z" fill="#1F281D" stroke="#C8A256" stroke-width="1.5"/>
+        <path d="M33 8h14v16c0 4 3 8 6 12H27c3-4 6-8 6-12V8z" fill="#C8A256"/>
+        <rect x="21" y="96" width="38" height="54" fill="#F8F2E4" stroke="#C8A256"/>
+        <text x="40" y="128" text-anchor="middle" font-family="Georgia" font-size="11" font-weight="bold" fill="#181215">NV</text>
+      </g>
+      <g transform="translate(100,14)">
+        <path d="M34 6h12v22c0 5 15 7 15 18v220H19V46c0-11 15-13 15-18V6z" fill="#420C1A" stroke="#E5C483" stroke-width="1.8"/>
+        <rect x="33.5" y="5" width="13" height="19" fill="#9A1934"/>
+        <rect x="22" y="78" width="36" height="68" fill="#FCF8EF" stroke="#C8A256"/>
+        <rect x="25" y="81" width="30" height="62" fill="none" stroke="#7D1128" stroke-width="0.8"/>
+        <text x="40" y="102" text-anchor="middle" font-family="Georgia" font-size="5" fill="#7D1128" letter-spacing="0.5">GRAND VIN</text>
+        <text x="40" y="122" text-anchor="middle" font-family="Georgia" font-size="13" font-weight="bold" fill="#181215">1982</text>
+      </g>
+      <g transform="translate(178,38)">
+        <path d="M34 8h12v18c0 12 17 22 17 42v174H17V68c0-20 17-30 17-42V8z" fill="#541022" stroke="#C8A256" stroke-width="1.5"/>
+        <rect x="33.5" y="7" width="13" height="16" fill="#7D1128"/>
+        <rect x="21" y="94" width="38" height="54" fill="#FAF4E8" stroke="#C8A256"/>
+        <text x="40" y="126" text-anchor="middle" font-family="Georgia" font-size="11" font-weight="bold" fill="#181215">2001</text>
+      </g>
+    </svg>
+  </div>
 </div>
 </body></html>`;
 
 const iconHtml = (size, maskable) => {
-  const pad = maskable ? Math.round(size * 0.14) : 0;
-  const rx = maskable ? 0 : Math.round(size * 0.22);
-  const r = Math.round((size - pad * 2) * 0.37);
-  const fs = Math.round((size - pad * 2) * 0.42);
+  const rx = maskable ? 0 : Math.round(size * 0.08);
   return `<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet">
 <style>*{margin:0}body{width:${size}px;height:${size}px;background:transparent;overflow:hidden}</style></head><body>
-<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
-  <rect width="${size}" height="${size}" rx="${rx}" fill="#3C0E1B"/>
-  <circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="#D4AF6A" stroke-width="${Math.max(2, Math.round(size * 0.018))}" opacity="0.65"/>
-  <text x="${size / 2}" y="${Math.round(size / 2 + fs * 0.35)}" text-anchor="middle" font-family="'Shippori Mincho',serif" font-size="${fs}" font-weight="700" fill="#FAF4E6">雫</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="${Math.round((rx / size) * 64)}" fill="#141115"/>
+  <rect x="5" y="5" width="54" height="54" fill="none" stroke="#C5A059" stroke-width="1.2" opacity="0.75"/>
+  <path d="M23 11h6v7c0 3.5 5.5 6.5 5.5 13v21c0 1.2-.9 2-2 2H19.5c-1.1 0-2-.8-2-2V31c0-6.5 5.5-9.5 5.5-13v-7z" fill="#7D1128" stroke="#F4EFE6" stroke-width="1.4"/>
+  <rect x="22.5" y="10" width="7" height="3.5" fill="#C5A059"/>
+  <rect x="19.5" y="34" width="13" height="11" fill="#F4EFE6"/>
+  <path d="M39 24h10l-1 9a4.5 4.5 0 0 1-8 0l-1-9z" fill="#141115" stroke="#F4EFE6" stroke-width="1.4"/>
+  <path d="M39.8 29h8.4l-.4 3.8a4.2 4.2 0 0 1-7.6 0L39.8 29z" fill="#9E1B34"/>
+  <line x1="44" y1="36.8" x2="44" y2="52.5" stroke="#F4EFE6" stroke-width="1.4"/>
+  <line x1="39.5" y1="53" x2="48.5" y2="53" stroke="#F4EFE6" stroke-width="1.5"/>
 </svg></body></html>`;
 };
 

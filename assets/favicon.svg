@@ -1,6 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#3C0E1B"/>
-  <circle cx="32" cy="32" r="25" fill="none" stroke="#D4AF6A" stroke-width="1.5" opacity="0.55"/>
-  <path d="M32 13C32 13 19 28.5 19 37.5C19 44.68 24.82 50.5 32 50.5C39.18 50.5 45 44.68 45 37.5C45 28.5 32 13 32 13Z" fill="#7C1D34" stroke="#E8C988" stroke-width="2"/>
-  <path d="M26 36.5C25.5 41 28.2 44.5 32.5 45" fill="none" stroke="#F8F3E8" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <rect width="64" height="64" rx="4" fill="#141115"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#C5A059" stroke-width="1.2" opacity="0.7"/>
+  <!-- Burgundy Bottle Silhouette -->
+  <path d="M23 11h6v7c0 3.5 5.5 6.5 5.5 13v21c0 1.2-.9 2-2 2H19.5c-1.1 0-2-.8-2-2V31c0-6.5 5.5-9.5 5.5-13v-7z" fill="#7D1128" stroke="#F4EFE6" stroke-width="1.4"/>
+  <rect x="22.5" y="10" width="7" height="3.5" fill="#C5A059"/>
+  <rect x="19.5" y="34" width="13" height="11" fill="#F4EFE6" opacity="0.92"/>
+  <line x1="21.5" y1="38" x2="30.5" y2="38" stroke="#7D1128" stroke-width="1.2"/>
+  <line x1="22.5" y1="41.5" x2="29.5" y2="41.5" stroke="#141115" stroke-width="1"/>
+  <!-- Wine Glass Silhouette -->
+  <path d="M39 24h10l-1 9a4.5 4.5 0 0 1-8 0l-1-9z" fill="#141115" stroke="#F4EFE6" stroke-width="1.4"/>
+  <path d="M39.8 29h8.4l-.4 3.8a4.2 4.2 0 0 1-7.6 0L39.8 29z" fill="#9E1B34"/>
+  <line x1="44" y1="36.8" x2="44" y2="52.5" stroke="#F4EFE6" stroke-width="1.4"/>
+  <line x1="39.5" y1="53" x2="48.5" y2="53" stroke="#F4EFE6" stroke-width="1.5"/>
 </svg>

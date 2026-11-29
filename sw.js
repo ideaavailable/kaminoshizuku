@@ -1,6 +1,6 @@
 // SHIZUKU ARCHIVES Service Worker（オフライン対応・自動キャッシュ更新）
-const CACHE_NAME = 'shizuku-b07e1918ab';
-const PRECACHE = ["./","wines/","apostles/","regions/","offline.html","assets/css/site.css?v=2e5a2064c0","assets/js/theme.js?v=0e2963c054","assets/js/site.js?v=d06459cdfa","assets/js/wines.js?v=ee23dad32b","assets/js/map.js?v=b020100e99","assets/favicon.svg"];
+const CACHE_NAME = 'shizuku-6a227ad375';
+const PRECACHE = ["./","wines/","apostles/","regions/","offline.html","assets/css/site.css?v=80ea29a42c","assets/js/theme.js?v=0e2963c054","assets/js/site.js?v=d06459cdfa","assets/js/wines.js?v=ee23dad32b","assets/js/map.js?v=b020100e99","assets/favicon.svg"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
